@@ -1,4 +1,4 @@
-"""Runner for Authentic Roblox-Style Character Prototype (single character visual test)."""
+"""Runner for Authentic Roblox-Style Character Prototype V2."""
 
 import json
 import subprocess
@@ -7,8 +7,16 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw
 
-from build_rbxmx import BASE_PART_SIZES, R15_JOINTS, build_authentic_rbxmx
+from build_rbxmx import REQUIRED_R15_PARTS, build_authentic_rbxmx
 from extract_clean_skirt_tex import extract_clean_textures
+
+REQUIRED_JOINTS = [
+    "Root", "Waist", "Neck",
+    "LeftShoulder", "LeftElbow", "LeftWrist",
+    "RightShoulder", "RightElbow", "RightWrist",
+    "LeftHip", "LeftKnee", "LeftAnkle",
+    "RightHip", "RightKnee", "RightAnkle",
+]
 
 
 def validate_rbxmx(rbxmx_path: Path) -> dict:
@@ -25,19 +33,55 @@ def validate_rbxmx(rbxmx_path: Path) -> dict:
         if el.find("./Properties/string[@name='Name']") is not None
     }
     has_humanoid = root.find(".//Item[@class='Humanoid']") is not None
+    has_face_decal = root.find(".//Item[@class='Decal']") is not None
     accessories = [
         el.find("./Properties/string[@name='Name']").text
         for el in root.findall(".//Item[@class='Accessory']")
     ]
-    missing_parts = [p for p in BASE_PART_SIZES if p not in parts]
-    missing_joints = [j[0] for j in R15_JOINTS if j[0] not in joints]
+    missing_parts = [p for p in REQUIRED_R15_PARTS if p not in parts]
+    missing_joints = [j for j in REQUIRED_JOINTS if j not in joints]
     return {
         "valid_r15": (not missing_parts and not missing_joints and has_humanoid),
         "missing_parts": missing_parts,
         "missing_joints": missing_joints,
         "has_humanoid": has_humanoid,
+        "has_face_decal": has_face_decal,
         "accessories": accessories,
     }
+
+
+def build_studio_place_rbxlx(rbxmx_path: Path, out_rbxlx: Path) -> Path:
+    """Wrap the RBXMX character inside a clean Baseplate .rbxlx for direct Roblox Studio preview."""
+    char_tree = ET.parse(rbxmx_path)
+    char_model = char_tree.getroot().find("./Item[@class='Model']")
+
+    root = ET.Element("roblox", {"version": "4"})
+    ET.SubElement(root, "External").text = "null"
+    ET.SubElement(root, "External").text = "nil"
+    ws = ET.SubElement(root, "Item", {"class": "Workspace", "referent": "RBX_WS"})
+    ET.SubElement(ws, "Properties").append(ET.Element("string", {"name": "Name"}))
+    ws.find("./Properties/string[@name='Name']").text = "Workspace"
+
+    # Baseplate at Y = -1 (top surface at Y = 0)
+    bp = ET.SubElement(ws, "Item", {"class": "Part", "referent": "RBX_BP"})
+    bp_p = ET.SubElement(bp, "Properties")
+    for tag, nm, txt in (("string", "Name", "Baseplate"), ("bool", "Anchored", "true"), ("bool", "Locked", "true")):
+        el = ET.SubElement(bp_p, tag, {"name": nm})
+        el.text = txt
+    sz = ET.SubElement(bp_p, "Vector3", {"name": "size"})
+    for ax, val in (("X", "64"), ("Y", "2"), ("Z", "64")):
+        ET.SubElement(sz, ax).text = val
+    cf = ET.SubElement(bp_p, "CoordinateFrame", {"name": "CFrame"})
+    for k, v in (("X", "0"), ("Y", "-1"), ("Z", "0"), ("R00", "1"), ("R01", "0"), ("R02", "0"), ("R10", "0"), ("R11", "1"), ("R12", "0"), ("R20", "0"), ("R21", "0"), ("R22", "1")):
+        ET.SubElement(cf, k).text = v
+
+    if char_model is not None:
+        ws.append(char_model)
+
+    tree = ET.ElementTree(root)
+    ET.indent(tree, space="  ")
+    tree.write(out_rbxlx, encoding="utf-8", xml_declaration=True)
+    return out_rbxlx
 
 
 def main() -> None:
@@ -59,11 +103,12 @@ def main() -> None:
     tex_info = extract_clean_textures(selected_crops, selected_masks, out_dir / "textures")
 
     cfg = {
-        "character_id": "unresolved_001_authentic_roblox",
+        "character_id": "unresolved_001_authentic_roblox_v2",
         "upper_tex_path": tex_info["upper_tex_path"],
         "skirt_tex_path": tex_info["skirt_tex_path"],
+        "head_face_path": tex_info["head_face_path"],
         "hair_rgb": prev_cfg["hair_rgb"],
-        "skin_rgb": prev_cfg["skin_rgb"],
+        "skin_rgb": tex_info["skin_rgb"],
         "shoe_rgb": prev_cfg["shoe_rgb"],
         "upper_rgb": tex_info["upper_rgb"],
         "skirt_rgb": tex_info["skirt_rgb"],
@@ -93,17 +138,18 @@ def main() -> None:
         hair_rgb=cfg["hair_rgb"],
         shoe_rgb=cfg["shoe_rgb"],
         waist_rgb=cfg["waist_rgb"],
+        skirt_stripe_rgbs=tex_info["skirt_stripe_rgbs"],
     )
     rbx_val = validate_rbxmx(rbxmx_path)
+    rbxlx_path = build_studio_place_rbxlx(rbxmx_path, out_dir / "unresolved_001_studio_preview.rbxlx")
 
-    # Build 6-panel visual comparison sheet
     comp_path = proto_dir / "authentic_roblox_comparison.png"
     cw, ch, pad = 270, 350, 12
     canvas = Image.new("RGB", (cw * 6 + pad * 7, ch + 60), color=(15, 23, 42))
     draw = ImageDraw.Draw(canvas)
     draw.text(
         (pad, 12),
-        "Authentic Roblox R15 Prototype — Reference Person vs Roblox R15 Reference vs Reconstructed Roblox Avatar (Front / Side / Back)",
+        "Authentic Roblox R15 V2 — Reference Person vs Roblox R15 Dummy vs Reconstructed Roblox Avatar (Front / Side / Back)",
         fill=(248, 250, 252),
     )
 
@@ -126,7 +172,7 @@ def main() -> None:
         im.close()
 
     canvas.save(comp_path)
-    print(json.dumps({"comparison": str(comp_path), "rbxmx": str(rbxmx_path), "rbxmx_validation": rbx_val}, indent=2))
+    print(json.dumps({"comparison": str(comp_path), "rbxmx": str(rbxmx_path), "rbxlx": str(rbxlx_path), "rbxmx_validation": rbx_val}, indent=2))
 
 
 if __name__ == "__main__":

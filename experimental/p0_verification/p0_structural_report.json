@@ -1,0 +1,65 @@
+{
+  "unresolved_001_audit": {
+    "valid_r15": true,
+    "missing_parts": [],
+    "missing_joints": [],
+    "has_humanoid": true,
+    "has_face_decal": true,
+    "accessories": [
+      "ShortBobHair",
+      "StripedSkirt"
+    ],
+    "broken_joints": [],
+    "broken_welds": [],
+    "weld_count": 32,
+    "joint_count": 15,
+    "decal_face_token": "5",
+    "decal_texture": "rbxasset://textures/face.png"
+  },
+  "character_001_audit": {
+    "valid_r15": true,
+    "missing_parts": [],
+    "missing_joints": [],
+    "has_humanoid": true,
+    "has_face_decal": true,
+    "accessories": [
+      "ShortBobHair",
+      "StripedSkirt"
+    ],
+    "broken_joints": [],
+    "broken_welds": [],
+    "weld_count": 32,
+    "joint_count": 15,
+    "decal_face_token": "5",
+    "decal_texture": "rbxasset://textures/face.png"
+  },
+  "character_001_palette": {
+    "hair_rgb": [
+      86,
+      68,
+      85
+    ],
+    "skin_rgb": [
+      80,
+      80,
+      80
+    ],
+    "upper_rgb": [
+      65,
+      51,
+      62
+    ],
+    "skirt_rgb": [
+      54,
+      41,
+      55
+    ],
+    "shoe_rgb": [
+      100,
+      62,
+      56
+    ]
+  },
+  "character_001_comparison": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\p0_verification\\character_001_comparison.png",
+  "character_001_rbxlx": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\p0_verification\\character_001\\character_001_studio_preview.rbxlx"
+}

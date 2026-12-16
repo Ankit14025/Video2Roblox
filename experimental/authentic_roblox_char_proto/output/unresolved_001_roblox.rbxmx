@@ -22,13 +22,13 @@
           <B>0.6471</B>
         </Color3>
         <Vector3 name="size">
-          <X>1.7200</X>
-          <Y>1.9800</Y>
-          <Z>0.8200</Z>
+          <X>1.5000</X>
+          <Y>1.9000</Y>
+          <Z>0.7800</Z>
         </Vector3>
         <CoordinateFrame name="CFrame">
           <X>0.0000</X>
-          <Y>3.5640</Y>
+          <Y>3.5900</Y>
           <Z>0.0000</Z>
           <R00>1.0000</R00>
           <R01>0.0000</R01>
@@ -36,7 +36,7 @@
           <R10>0.0000</R10>
           <R11>1.0000</R11>
           <R12>0.0000</R12>
-          <R20>0.0000</R20>
+          <R20>-0.0000</R20>
           <R21>0.0000</R21>
           <R22>1.0000</R22>
         </CoordinateFrame>
@@ -57,13 +57,13 @@
           <B>0.3843</B>
         </Color3>
         <Vector3 name="size">
-          <X>1.7200</X>
-          <Y>0.3960</Y>
-          <Z>0.8200</Z>
+          <X>1.5000</X>
+          <Y>0.4000</Y>
+          <Z>0.7800</Z>
         </Vector3>
         <CoordinateFrame name="CFrame">
           <X>0.0000</X>
-          <Y>2.7720</Y>
+          <Y>2.8400</Y>
           <Z>0.0000</Z>
           <R00>1.0000</R00>
           <R01>0.0000</R01>
@@ -71,7 +71,7 @@
           <R10>0.0000</R10>
           <R11>1.0000</R11>
           <R12>0.0000</R12>
-          <R20>0.0000</R20>
+          <R20>-0.0000</R20>
           <R21>0.0000</R21>
           <R22>1.0000</R22>
         </CoordinateFrame>
@@ -83,7 +83,7 @@
           <Ref name="Part1">RBX_LowerTorso</Ref>
           <CoordinateFrame name="C0">
             <X>0.0000</X>
-            <Y>-0.1980</Y>
+            <Y>-0.7500</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -91,7 +91,7 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
@@ -105,7 +105,7 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
@@ -127,13 +127,13 @@
           <B>0.3843</B>
         </Color3>
         <Vector3 name="size">
-          <X>1.7200</X>
-          <Y>1.5840</Y>
-          <Z>0.8200</Z>
+          <X>1.5500</X>
+          <Y>1.5000</Y>
+          <Z>0.7800</Z>
         </Vector3>
         <CoordinateFrame name="CFrame">
           <X>0.0000</X>
-          <Y>3.7620</Y>
+          <Y>3.7900</Y>
           <Z>0.0000</Z>
           <R00>1.0000</R00>
           <R01>0.0000</R01>
@@ -141,7 +141,7 @@
           <R10>0.0000</R10>
           <R11>1.0000</R11>
           <R12>0.0000</R12>
-          <R20>0.0000</R20>
+          <R20>-0.0000</R20>
           <R21>0.0000</R21>
           <R22>1.0000</R22>
         </CoordinateFrame>
@@ -153,7 +153,7 @@
           <Ref name="Part1">RBX_UpperTorso</Ref>
           <CoordinateFrame name="C0">
             <X>0.0000</X>
-            <Y>0.1980</Y>
+            <Y>0.2000</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -161,13 +161,13 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
           <CoordinateFrame name="C1">
             <X>0.0000</X>
-            <Y>-0.7920</Y>
+            <Y>-0.7500</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -175,7 +175,7 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
@@ -192,9 +192,9 @@
         <token name="TopSurface">0</token>
         <token name="BottomSurface">0</token>
         <Color3 name="Color3uint8">
-          <R>0.3333</R>
-          <G>0.1922</G>
-          <B>0.1686</B>
+          <R>0.3608</R>
+          <G>0.3137</G>
+          <B>0.3137</B>
         </Color3>
         <Vector3 name="size">
           <X>1.1520</X>
@@ -203,7 +203,7 @@
         </Vector3>
         <CoordinateFrame name="CFrame">
           <X>0.0000</X>
-          <Y>5.1300</Y>
+          <Y>5.1160</Y>
           <Z>0.0000</Z>
           <R00>1.0000</R00>
           <R01>0.0000</R01>
@@ -211,7 +211,7 @@
           <R10>0.0000</R10>
           <R11>1.0000</R11>
           <R12>0.0000</R12>
-          <R20>0.0000</R20>
+          <R20>-0.0000</R20>
           <R21>0.0000</R21>
           <R22>1.0000</R22>
         </CoordinateFrame>
@@ -227,6 +227,13 @@
           </Vector3>
         </Properties>
       </Item>
+      <Item class="Decal" referent="RBX_FaceDecal">
+        <Properties>
+          <string name="Name">face</string>
+          <token name="Face">5</token>
+          <Content name="Texture">rbxasset://textures/face.png</Content>
+        </Properties>
+      </Item>
       <Item class="Motor6D" referent="RBX_J_2">
         <Properties>
           <string name="Name">Neck</string>
@@ -234,7 +241,7 @@
           <Ref name="Part1">RBX_Head</Ref>
           <CoordinateFrame name="C0">
             <X>0.0000</X>
-            <Y>0.7920</Y>
+            <Y>0.7500</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -242,13 +249,13 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
           <CoordinateFrame name="C1">
             <X>0.0000</X>
-            <Y>-0.5940</Y>
+            <Y>-0.5760</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -256,7 +263,7 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
@@ -278,12 +285,12 @@
           <B>0.3843</B>
         </Color3>
         <Vector3 name="size">
-          <X>0.8600</X>
-          <Y>1.1880</Y>
-          <Z>0.8200</Z>
+          <X>0.6200</X>
+          <Y>1.1600</Y>
+          <Z>0.6400</Z>
         </Vector3>
         <CoordinateFrame name="CFrame">
-          <X>-1.2900</X>
+          <X>-1.0950</X>
           <Y>3.9600</Y>
           <Z>0.0000</Z>
           <R00>1.0000</R00>
@@ -292,7 +299,7 @@
           <R10>0.0000</R10>
           <R11>1.0000</R11>
           <R12>0.0000</R12>
-          <R20>0.0000</R20>
+          <R20>-0.0000</R20>
           <R21>0.0000</R21>
           <R22>1.0000</R22>
         </CoordinateFrame>
@@ -303,8 +310,8 @@
           <Ref name="Part0">RBX_UpperTorso</Ref>
           <Ref name="Part1">RBX_LeftUpperArm</Ref>
           <CoordinateFrame name="C0">
-            <X>-1.2900</X>
-            <Y>0.3960</Y>
+            <X>-1.0950</X>
+            <Y>0.3440</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -312,13 +319,13 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
           <CoordinateFrame name="C1">
             <X>0.0000</X>
-            <Y>0.3960</Y>
+            <Y>0.1740</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -326,7 +333,7 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
@@ -348,13 +355,13 @@
           <B>0.3843</B>
         </Color3>
         <Vector3 name="size">
-          <X>0.8600</X>
-          <Y>0.9900</Y>
-          <Z>0.8200</Z>
+          <X>0.6200</X>
+          <Y>0.9600</Y>
+          <Z>0.6400</Z>
         </Vector3>
         <CoordinateFrame name="CFrame">
-          <X>-1.2900</X>
-          <Y>2.8710</Y>
+          <X>-1.0950</X>
+          <Y>2.9000</Y>
           <Z>0.0000</Z>
           <R00>1.0000</R00>
           <R01>0.0000</R01>
@@ -362,7 +369,7 @@
           <R10>0.0000</R10>
           <R11>1.0000</R11>
           <R12>0.0000</R12>
-          <R20>0.0000</R20>
+          <R20>-0.0000</R20>
           <R21>0.0000</R21>
           <R22>1.0000</R22>
         </CoordinateFrame>
@@ -374,7 +381,7 @@
           <Ref name="Part1">RBX_LeftLowerArm</Ref>
           <CoordinateFrame name="C0">
             <X>0.0000</X>
-            <Y>-0.5940</Y>
+            <Y>-0.5800</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -382,13 +389,13 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
           <CoordinateFrame name="C1">
             <X>0.0000</X>
-            <Y>0.4950</Y>
+            <Y>0.4800</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -396,7 +403,7 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
@@ -413,18 +420,18 @@
         <token name="TopSurface">0</token>
         <token name="BottomSurface">0</token>
         <Color3 name="Color3uint8">
-          <R>0.3333</R>
-          <G>0.1922</G>
-          <B>0.1686</B>
+          <R>0.3608</R>
+          <G>0.3137</G>
+          <B>0.3137</B>
         </Color3>
         <Vector3 name="size">
-          <X>0.8600</X>
-          <Y>0.2970</Y>
-          <Z>0.8200</Z>
+          <X>0.6200</X>
+          <Y>0.2800</Y>
+          <Z>0.6400</Z>
         </Vector3>
         <CoordinateFrame name="CFrame">
-          <X>-1.2900</X>
-          <Y>2.2275</Y>
+          <X>-1.0950</X>
+          <Y>2.2800</Y>
           <Z>0.0000</Z>
           <R00>1.0000</R00>
           <R01>0.0000</R01>
@@ -432,7 +439,7 @@
           <R10>0.0000</R10>
           <R11>1.0000</R11>
           <R12>0.0000</R12>
-          <R20>0.0000</R20>
+          <R20>-0.0000</R20>
           <R21>0.0000</R21>
           <R22>1.0000</R22>
         </CoordinateFrame>
@@ -444,7 +451,7 @@
           <Ref name="Part1">RBX_LeftHand</Ref>
           <CoordinateFrame name="C0">
             <X>0.0000</X>
-            <Y>-0.4950</Y>
+            <Y>-0.4800</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -452,13 +459,13 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
           <CoordinateFrame name="C1">
             <X>0.0000</X>
-            <Y>0.1485</Y>
+            <Y>0.1400</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -466,7 +473,7 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
@@ -488,12 +495,12 @@
           <B>0.3843</B>
         </Color3>
         <Vector3 name="size">
-          <X>0.8600</X>
-          <Y>1.1880</Y>
-          <Z>0.8200</Z>
+          <X>0.6200</X>
+          <Y>1.1600</Y>
+          <Z>0.6400</Z>
         </Vector3>
         <CoordinateFrame name="CFrame">
-          <X>1.2900</X>
+          <X>1.0950</X>
           <Y>3.9600</Y>
           <Z>0.0000</Z>
           <R00>1.0000</R00>
@@ -502,7 +509,7 @@
           <R10>0.0000</R10>
           <R11>1.0000</R11>
           <R12>0.0000</R12>
-          <R20>0.0000</R20>
+          <R20>-0.0000</R20>
           <R21>0.0000</R21>
           <R22>1.0000</R22>
         </CoordinateFrame>
@@ -513,8 +520,8 @@
           <Ref name="Part0">RBX_UpperTorso</Ref>
           <Ref name="Part1">RBX_RightUpperArm</Ref>
           <CoordinateFrame name="C0">
-            <X>1.2900</X>
-            <Y>0.3960</Y>
+            <X>1.0950</X>
+            <Y>0.3440</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -522,13 +529,13 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
           <CoordinateFrame name="C1">
             <X>0.0000</X>
-            <Y>0.3960</Y>
+            <Y>0.1740</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -536,7 +543,7 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
@@ -558,13 +565,13 @@
           <B>0.3843</B>
         </Color3>
         <Vector3 name="size">
-          <X>0.8600</X>
-          <Y>0.9900</Y>
-          <Z>0.8200</Z>
+          <X>0.6200</X>
+          <Y>0.9600</Y>
+          <Z>0.6400</Z>
         </Vector3>
         <CoordinateFrame name="CFrame">
-          <X>1.2900</X>
-          <Y>2.8710</Y>
+          <X>1.0950</X>
+          <Y>2.9000</Y>
           <Z>0.0000</Z>
           <R00>1.0000</R00>
           <R01>0.0000</R01>
@@ -572,7 +579,7 @@
           <R10>0.0000</R10>
           <R11>1.0000</R11>
           <R12>0.0000</R12>
-          <R20>0.0000</R20>
+          <R20>-0.0000</R20>
           <R21>0.0000</R21>
           <R22>1.0000</R22>
         </CoordinateFrame>
@@ -584,7 +591,7 @@
           <Ref name="Part1">RBX_RightLowerArm</Ref>
           <CoordinateFrame name="C0">
             <X>0.0000</X>
-            <Y>-0.5940</Y>
+            <Y>-0.5800</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -592,13 +599,13 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
           <CoordinateFrame name="C1">
             <X>0.0000</X>
-            <Y>0.4950</Y>
+            <Y>0.4800</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -606,7 +613,7 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
@@ -623,18 +630,18 @@
         <token name="TopSurface">0</token>
         <token name="BottomSurface">0</token>
         <Color3 name="Color3uint8">
-          <R>0.3333</R>
-          <G>0.1922</G>
-          <B>0.1686</B>
+          <R>0.3608</R>
+          <G>0.3137</G>
+          <B>0.3137</B>
         </Color3>
         <Vector3 name="size">
-          <X>0.8600</X>
-          <Y>0.2970</Y>
-          <Z>0.8200</Z>
+          <X>0.6200</X>
+          <Y>0.2800</Y>
+          <Z>0.6400</Z>
         </Vector3>
         <CoordinateFrame name="CFrame">
-          <X>1.2900</X>
-          <Y>2.2275</Y>
+          <X>1.0950</X>
+          <Y>2.2800</Y>
           <Z>0.0000</Z>
           <R00>1.0000</R00>
           <R01>0.0000</R01>
@@ -642,7 +649,7 @@
           <R10>0.0000</R10>
           <R11>1.0000</R11>
           <R12>0.0000</R12>
-          <R20>0.0000</R20>
+          <R20>-0.0000</R20>
           <R21>0.0000</R21>
           <R22>1.0000</R22>
         </CoordinateFrame>
@@ -654,7 +661,7 @@
           <Ref name="Part1">RBX_RightHand</Ref>
           <CoordinateFrame name="C0">
             <X>0.0000</X>
-            <Y>-0.4950</Y>
+            <Y>-0.4800</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -662,13 +669,13 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
           <CoordinateFrame name="C1">
             <X>0.0000</X>
-            <Y>0.1485</Y>
+            <Y>0.1400</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -676,7 +683,7 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
@@ -693,18 +700,18 @@
         <token name="TopSurface">0</token>
         <token name="BottomSurface">0</token>
         <Color3 name="Color3uint8">
-          <R>0.3333</R>
-          <G>0.1922</G>
-          <B>0.1686</B>
+          <R>0.3608</R>
+          <G>0.3137</G>
+          <B>0.3137</B>
         </Color3>
         <Vector3 name="size">
-          <X>0.8600</X>
-          <Y>1.1880</Y>
-          <Z>0.8200</Z>
+          <X>0.7400</X>
+          <Y>1.2400</Y>
+          <Z>0.7600</Z>
         </Vector3>
         <CoordinateFrame name="CFrame">
-          <X>-0.4300</X>
-          <Y>1.9800</Y>
+          <X>-0.3800</X>
+          <Y>2.0200</Y>
           <Z>0.0000</Z>
           <R00>1.0000</R00>
           <R01>0.0000</R01>
@@ -712,7 +719,7 @@
           <R10>0.0000</R10>
           <R11>1.0000</R11>
           <R12>0.0000</R12>
-          <R20>0.0000</R20>
+          <R20>-0.0000</R20>
           <R21>0.0000</R21>
           <R22>1.0000</R22>
         </CoordinateFrame>
@@ -723,8 +730,8 @@
           <Ref name="Part0">RBX_LowerTorso</Ref>
           <Ref name="Part1">RBX_LeftUpperLeg</Ref>
           <CoordinateFrame name="C0">
-            <X>-0.4300</X>
-            <Y>-0.1980</Y>
+            <X>-0.3800</X>
+            <Y>-0.2000</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -732,13 +739,13 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
           <CoordinateFrame name="C1">
             <X>0.0000</X>
-            <Y>0.5940</Y>
+            <Y>0.6200</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -746,7 +753,7 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
@@ -763,18 +770,18 @@
         <token name="TopSurface">0</token>
         <token name="BottomSurface">0</token>
         <Color3 name="Color3uint8">
-          <R>0.3333</R>
-          <G>0.1922</G>
-          <B>0.1686</B>
+          <R>0.3608</R>
+          <G>0.3137</G>
+          <B>0.3137</B>
         </Color3>
         <Vector3 name="size">
-          <X>0.8600</X>
-          <Y>1.0890</Y>
-          <Z>0.8200</Z>
+          <X>0.7400</X>
+          <Y>1.1200</Y>
+          <Z>0.7600</Z>
         </Vector3>
         <CoordinateFrame name="CFrame">
-          <X>-0.4300</X>
-          <Y>0.8415</Y>
+          <X>-0.3800</X>
+          <Y>0.8400</Y>
           <Z>0.0000</Z>
           <R00>1.0000</R00>
           <R01>0.0000</R01>
@@ -782,7 +789,7 @@
           <R10>0.0000</R10>
           <R11>1.0000</R11>
           <R12>0.0000</R12>
-          <R20>0.0000</R20>
+          <R20>-0.0000</R20>
           <R21>0.0000</R21>
           <R22>1.0000</R22>
         </CoordinateFrame>
@@ -794,7 +801,7 @@
           <Ref name="Part1">RBX_LeftLowerLeg</Ref>
           <CoordinateFrame name="C0">
             <X>0.0000</X>
-            <Y>-0.5940</Y>
+            <Y>-0.6200</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -802,13 +809,13 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
           <CoordinateFrame name="C1">
             <X>0.0000</X>
-            <Y>0.5445</Y>
+            <Y>0.5600</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -816,7 +823,7 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
@@ -838,13 +845,13 @@
           <B>0.1765</B>
         </Color3>
         <Vector3 name="size">
-          <X>0.8600</X>
-          <Y>0.2970</Y>
-          <Z>0.8200</Z>
+          <X>0.7400</X>
+          <Y>0.2800</Y>
+          <Z>0.7600</Z>
         </Vector3>
         <CoordinateFrame name="CFrame">
-          <X>-0.4300</X>
-          <Y>0.1485</Y>
+          <X>-0.3800</X>
+          <Y>0.1400</Y>
           <Z>0.0000</Z>
           <R00>1.0000</R00>
           <R01>0.0000</R01>
@@ -852,7 +859,7 @@
           <R10>0.0000</R10>
           <R11>1.0000</R11>
           <R12>0.0000</R12>
-          <R20>0.0000</R20>
+          <R20>-0.0000</R20>
           <R21>0.0000</R21>
           <R22>1.0000</R22>
         </CoordinateFrame>
@@ -864,7 +871,7 @@
           <Ref name="Part1">RBX_LeftFoot</Ref>
           <CoordinateFrame name="C0">
             <X>0.0000</X>
-            <Y>-0.5445</Y>
+            <Y>-0.5600</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -872,13 +879,13 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
           <CoordinateFrame name="C1">
             <X>0.0000</X>
-            <Y>0.1485</Y>
+            <Y>0.1400</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -886,7 +893,7 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
@@ -903,18 +910,18 @@
         <token name="TopSurface">0</token>
         <token name="BottomSurface">0</token>
         <Color3 name="Color3uint8">
-          <R>0.3333</R>
-          <G>0.1922</G>
-          <B>0.1686</B>
+          <R>0.3608</R>
+          <G>0.3137</G>
+          <B>0.3137</B>
         </Color3>
         <Vector3 name="size">
-          <X>0.8600</X>
-          <Y>1.1880</Y>
-          <Z>0.8200</Z>
+          <X>0.7400</X>
+          <Y>1.2400</Y>
+          <Z>0.7600</Z>
         </Vector3>
         <CoordinateFrame name="CFrame">
-          <X>0.4300</X>
-          <Y>1.9800</Y>
+          <X>0.3800</X>
+          <Y>2.0200</Y>
           <Z>0.0000</Z>
           <R00>1.0000</R00>
           <R01>0.0000</R01>
@@ -922,7 +929,7 @@
           <R10>0.0000</R10>
           <R11>1.0000</R11>
           <R12>0.0000</R12>
-          <R20>0.0000</R20>
+          <R20>-0.0000</R20>
           <R21>0.0000</R21>
           <R22>1.0000</R22>
         </CoordinateFrame>
@@ -933,8 +940,8 @@
           <Ref name="Part0">RBX_LowerTorso</Ref>
           <Ref name="Part1">RBX_RightUpperLeg</Ref>
           <CoordinateFrame name="C0">
-            <X>0.4300</X>
-            <Y>-0.1980</Y>
+            <X>0.3800</X>
+            <Y>-0.2000</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -942,13 +949,13 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
           <CoordinateFrame name="C1">
             <X>0.0000</X>
-            <Y>0.5940</Y>
+            <Y>0.6200</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -956,7 +963,7 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
@@ -973,18 +980,18 @@
         <token name="TopSurface">0</token>
         <token name="BottomSurface">0</token>
         <Color3 name="Color3uint8">
-          <R>0.3333</R>
-          <G>0.1922</G>
-          <B>0.1686</B>
+          <R>0.3608</R>
+          <G>0.3137</G>
+          <B>0.3137</B>
         </Color3>
         <Vector3 name="size">
-          <X>0.8600</X>
-          <Y>1.0890</Y>
-          <Z>0.8200</Z>
+          <X>0.7400</X>
+          <Y>1.1200</Y>
+          <Z>0.7600</Z>
         </Vector3>
         <CoordinateFrame name="CFrame">
-          <X>0.4300</X>
-          <Y>0.8415</Y>
+          <X>0.3800</X>
+          <Y>0.8400</Y>
           <Z>0.0000</Z>
           <R00>1.0000</R00>
           <R01>0.0000</R01>
@@ -992,7 +999,7 @@
           <R10>0.0000</R10>
           <R11>1.0000</R11>
           <R12>0.0000</R12>
-          <R20>0.0000</R20>
+          <R20>-0.0000</R20>
           <R21>0.0000</R21>
           <R22>1.0000</R22>
         </CoordinateFrame>
@@ -1004,7 +1011,7 @@
           <Ref name="Part1">RBX_RightLowerLeg</Ref>
           <CoordinateFrame name="C0">
             <X>0.0000</X>
-            <Y>-0.5940</Y>
+            <Y>-0.6200</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -1012,13 +1019,13 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
           <CoordinateFrame name="C1">
             <X>0.0000</X>
-            <Y>0.5445</Y>
+            <Y>0.5600</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -1026,7 +1033,7 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
@@ -1048,13 +1055,13 @@
           <B>0.1765</B>
         </Color3>
         <Vector3 name="size">
-          <X>0.8600</X>
-          <Y>0.2970</Y>
-          <Z>0.8200</Z>
+          <X>0.7400</X>
+          <Y>0.2800</Y>
+          <Z>0.7600</Z>
         </Vector3>
         <CoordinateFrame name="CFrame">
-          <X>0.4300</X>
-          <Y>0.1485</Y>
+          <X>0.3800</X>
+          <Y>0.1400</Y>
           <Z>0.0000</Z>
           <R00>1.0000</R00>
           <R01>0.0000</R01>
@@ -1062,7 +1069,7 @@
           <R10>0.0000</R10>
           <R11>1.0000</R11>
           <R12>0.0000</R12>
-          <R20>0.0000</R20>
+          <R20>-0.0000</R20>
           <R21>0.0000</R21>
           <R22>1.0000</R22>
         </CoordinateFrame>
@@ -1074,7 +1081,7 @@
           <Ref name="Part1">RBX_RightFoot</Ref>
           <CoordinateFrame name="C0">
             <X>0.0000</X>
-            <Y>-0.5445</Y>
+            <Y>-0.5600</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -1082,13 +1089,13 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
           <CoordinateFrame name="C1">
             <X>0.0000</X>
-            <Y>0.1485</Y>
+            <Y>0.1400</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -1096,7 +1103,7 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
@@ -1111,7 +1118,7 @@
     </Item>
     <Item class="Accessory" referent="RBX_HairAcc">
       <Properties>
-        <string name="Name">ShoulderBobHair</string>
+        <string name="Name">ShortBobHair</string>
       </Properties>
       <Item class="Part" referent="RBX_HairP_0">
         <Properties>
@@ -1128,23 +1135,23 @@
             <B>0.2353</B>
           </Color3>
           <Vector3 name="size">
-            <X>1.1904</X>
-            <Y>0.4224</Y>
-            <Z>1.1904</Z>
+            <X>0.6144</X>
+            <Y>0.2496</Y>
+            <Z>1.0176</Z>
           </Vector3>
           <CoordinateFrame name="CFrame">
-            <X>0.0000</X>
-            <Y>5.5524</Y>
+            <X>-0.2880</X>
+            <Y>5.5768</Y>
             <Z>0.0384</Z>
-            <R00>1.0000</R00>
-            <R01>0.0000</R01>
-            <R02>0.0000</R02>
-            <R10>0.0000</R10>
-            <R11>1.0000</R11>
-            <R12>0.0000</R12>
-            <R20>0.0000</R20>
-            <R21>0.0000</R21>
-            <R22>1.0000</R22>
+            <R00>0.9848</R00>
+            <R01>-0.1732</R01>
+            <R02>-0.0121</R02>
+            <R10>0.1736</R10>
+            <R11>0.9824</R11>
+            <R12>0.0687</R12>
+            <R20>-0.0000</R20>
+            <R21>-0.0698</R21>
+            <R22>0.9976</R22>
           </CoordinateFrame>
         </Properties>
         <Item class="WeldConstraint" referent="RBX_HairW_0">
@@ -1157,7 +1164,7 @@
       </Item>
       <Item class="Part" referent="RBX_HairP_1">
         <Properties>
-          <string name="Name">HairBack</string>
+          <string name="Name">HairCrownR</string>
           <bool name="Anchored">false</bool>
           <bool name="CanCollide">false</bool>
           <float name="Transparency">0.00</float>
@@ -1170,23 +1177,23 @@
             <B>0.2353</B>
           </Color3>
           <Vector3 name="size">
-            <X>1.2480</X>
-            <Y>1.3248</Y>
-            <Z>0.4032</Z>
+            <X>0.6144</X>
+            <Y>0.2496</Y>
+            <Z>1.0176</Z>
           </Vector3>
           <CoordinateFrame name="CFrame">
-            <X>0.0000</X>
-            <Y>4.9956</Y>
-            <Z>0.4608</Z>
-            <R00>1.0000</R00>
-            <R01>0.0000</R01>
-            <R02>0.0000</R02>
-            <R10>0.0000</R10>
-            <R11>1.0000</R11>
-            <R12>0.0000</R12>
-            <R20>0.0000</R20>
-            <R21>0.0000</R21>
-            <R22>1.0000</R22>
+            <X>0.2880</X>
+            <Y>5.5768</Y>
+            <Z>0.0384</Z>
+            <R00>0.9848</R00>
+            <R01>0.1732</R01>
+            <R02>0.0121</R02>
+            <R10>-0.1736</R10>
+            <R11>0.9824</R11>
+            <R12>0.0687</R12>
+            <R20>-0.0000</R20>
+            <R21>-0.0698</R21>
+            <R22>0.9976</R22>
           </CoordinateFrame>
         </Properties>
         <Item class="WeldConstraint" referent="RBX_HairW_1">
@@ -1199,7 +1206,7 @@
       </Item>
       <Item class="Part" referent="RBX_HairP_2">
         <Properties>
-          <string name="Name">HairSideL</string>
+          <string name="Name">HairTopBack</string>
           <bool name="Anchored">false</bool>
           <bool name="CanCollide">false</bool>
           <float name="Transparency">0.00</float>
@@ -1212,23 +1219,23 @@
             <B>0.2353</B>
           </Color3>
           <Vector3 name="size">
-            <X>0.2688</X>
-            <Y>1.2096</Y>
-            <Z>0.7488</Z>
+            <X>1.1328</X>
+            <Y>0.3264</Y>
+            <Z>0.4224</Z>
           </Vector3>
           <CoordinateFrame name="CFrame">
-            <X>-0.5568</X>
-            <Y>5.0340</Y>
-            <Z>0.0768</Z>
+            <X>0.0000</X>
+            <Y>5.5000</Y>
+            <Z>0.4032</Z>
             <R00>1.0000</R00>
-            <R01>0.0000</R01>
+            <R01>-0.0000</R01>
             <R02>0.0000</R02>
             <R10>0.0000</R10>
-            <R11>1.0000</R11>
-            <R12>0.0000</R12>
-            <R20>0.0000</R20>
-            <R21>0.0000</R21>
-            <R22>1.0000</R22>
+            <R11>0.9511</R11>
+            <R12>0.3090</R12>
+            <R20>-0.0000</R20>
+            <R21>-0.3090</R21>
+            <R22>0.9511</R22>
           </CoordinateFrame>
         </Properties>
         <Item class="WeldConstraint" referent="RBX_HairW_2">
@@ -1241,7 +1248,7 @@
       </Item>
       <Item class="Part" referent="RBX_HairP_3">
         <Properties>
-          <string name="Name">HairSideR</string>
+          <string name="Name">HairBackUpper</string>
           <bool name="Anchored">false</bool>
           <bool name="CanCollide">false</bool>
           <float name="Transparency">0.00</float>
@@ -1254,29 +1261,407 @@
             <B>0.2353</B>
           </Color3>
           <Vector3 name="size">
-            <X>0.2688</X>
-            <Y>1.2096</Y>
-            <Z>0.7488</Z>
+            <X>1.1712</X>
+            <Y>0.6912</Y>
+            <Z>0.3072</Z>
           </Vector3>
           <CoordinateFrame name="CFrame">
-            <X>0.5568</X>
-            <Y>5.0340</Y>
-            <Z>0.0768</Z>
+            <X>0.0000</X>
+            <Y>5.1544</Y>
+            <Z>0.4800</Z>
             <R00>1.0000</R00>
-            <R01>0.0000</R01>
+            <R01>-0.0000</R01>
             <R02>0.0000</R02>
             <R10>0.0000</R10>
-            <R11>1.0000</R11>
-            <R12>0.0000</R12>
-            <R20>0.0000</R20>
-            <R21>0.0000</R21>
-            <R22>1.0000</R22>
+            <R11>0.9848</R11>
+            <R12>0.1736</R12>
+            <R20>-0.0000</R20>
+            <R21>-0.1736</R21>
+            <R22>0.9848</R22>
           </CoordinateFrame>
         </Properties>
         <Item class="WeldConstraint" referent="RBX_HairW_3">
           <Properties>
             <string name="Name">HairWeld_3</string>
             <Ref name="Part0">RBX_HairP_3</Ref>
+            <Ref name="Part1">RBX_Head</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_HairP_4">
+        <Properties>
+          <string name="Name">HairBackLower</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.1843</R>
+            <G>0.1608</G>
+            <B>0.2353</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>1.0560</X>
+            <Y>0.4992</Y>
+            <Z>0.2688</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.0000</X>
+            <Y>4.7320</Y>
+            <Z>0.4416</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>0.9781</R11>
+            <R12>-0.2079</R12>
+            <R20>-0.0000</R20>
+            <R21>0.2079</R21>
+            <R22>0.9781</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_HairW_4">
+          <Properties>
+            <string name="Name">HairWeld_4</string>
+            <Ref name="Part0">RBX_HairP_4</Ref>
+            <Ref name="Part1">RBX_Head</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_HairP_5">
+        <Properties>
+          <string name="Name">HairSideUpperL</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.1843</R>
+            <G>0.1608</G>
+            <B>0.2353</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.2304</X>
+            <Y>0.6720</Y>
+            <Z>0.6912</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>-0.5376</X>
+            <Y>5.2312</Y>
+            <Z>0.0576</Z>
+            <R00>0.9879</R00>
+            <R01>-0.1392</R01>
+            <R02>0.0691</R02>
+            <R10>0.1388</R10>
+            <R11>0.9903</R11>
+            <R12>0.0097</R12>
+            <R20>-0.0698</R20>
+            <R21>0.0000</R21>
+            <R22>0.9976</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_HairW_5">
+          <Properties>
+            <string name="Name">HairWeld_5</string>
+            <Ref name="Part0">RBX_HairP_5</Ref>
+            <Ref name="Part1">RBX_Head</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_HairP_6">
+        <Properties>
+          <string name="Name">HairSideUpperR</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.1843</R>
+            <G>0.1608</G>
+            <B>0.2353</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.2304</X>
+            <Y>0.6720</Y>
+            <Z>0.6912</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.5376</X>
+            <Y>5.2312</Y>
+            <Z>0.0576</Z>
+            <R00>0.9879</R00>
+            <R01>0.1392</R01>
+            <R02>-0.0691</R02>
+            <R10>-0.1388</R10>
+            <R11>0.9903</R11>
+            <R12>0.0097</R12>
+            <R20>0.0698</R20>
+            <R21>0.0000</R21>
+            <R22>0.9976</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_HairW_6">
+          <Properties>
+            <string name="Name">HairWeld_6</string>
+            <Ref name="Part0">RBX_HairP_6</Ref>
+            <Ref name="Part1">RBX_Head</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_HairP_7">
+        <Properties>
+          <string name="Name">HairSideLowerL</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.1843</R>
+            <G>0.1608</G>
+            <B>0.2353</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.2112</X>
+            <Y>0.4992</Y>
+            <Z>0.5568</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>-0.5184</X>
+            <Y>4.7896</Y>
+            <Z>0.1152</Z>
+            <R00>0.9824</R00>
+            <R01>0.1815</R01>
+            <R02>-0.0439</R02>
+            <R10>-0.1732</R10>
+            <R11>0.9735</R11>
+            <R12>0.1491</R12>
+            <R20>0.0698</R20>
+            <R21>-0.1388</R21>
+            <R22>0.9879</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_HairW_7">
+          <Properties>
+            <string name="Name">HairWeld_7</string>
+            <Ref name="Part0">RBX_HairP_7</Ref>
+            <Ref name="Part1">RBX_Head</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_HairP_8">
+        <Properties>
+          <string name="Name">HairSideLowerR</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.1843</R>
+            <G>0.1608</G>
+            <B>0.2353</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.2112</X>
+            <Y>0.4992</Y>
+            <Z>0.5568</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.5184</X>
+            <Y>4.7896</Y>
+            <Z>0.1152</Z>
+            <R00>0.9824</R00>
+            <R01>-0.1815</R01>
+            <R02>0.0439</R02>
+            <R10>0.1732</R10>
+            <R11>0.9735</R11>
+            <R12>0.1491</R12>
+            <R20>-0.0698</R20>
+            <R21>-0.1388</R21>
+            <R22>0.9879</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_HairW_8">
+          <Properties>
+            <string name="Name">HairWeld_8</string>
+            <Ref name="Part0">RBX_HairP_8</Ref>
+            <Ref name="Part1">RBX_Head</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_HairP_9">
+        <Properties>
+          <string name="Name">HairBangL</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.1843</R>
+            <G>0.1608</G>
+            <B>0.2353</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.4416</X>
+            <Y>0.2688</Y>
+            <Z>0.2112</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>-0.3264</X>
+            <Y>5.4808</Y>
+            <Z>-0.4416</Z>
+            <R00>0.9303</R00>
+            <R01>-0.3477</R01>
+            <R02>-0.1171</R02>
+            <R10>0.3023</R10>
+            <R11>0.9073</R11>
+            <R12>-0.2924</R12>
+            <R20>0.2079</R20>
+            <R21>0.2366</R21>
+            <R22>0.9491</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_HairW_9">
+          <Properties>
+            <string name="Name">HairWeld_9</string>
+            <Ref name="Part0">RBX_HairP_9</Ref>
+            <Ref name="Part1">RBX_Head</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_HairP_10">
+        <Properties>
+          <string name="Name">HairBangR</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.1843</R>
+            <G>0.1608</G>
+            <B>0.2353</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.4416</X>
+            <Y>0.2688</Y>
+            <Z>0.2112</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.3264</X>
+            <Y>5.4808</Y>
+            <Z>-0.4416</Z>
+            <R00>0.9303</R00>
+            <R01>0.3477</R01>
+            <R02>0.1171</R02>
+            <R10>-0.3023</R10>
+            <R11>0.9073</R11>
+            <R12>-0.2924</R12>
+            <R20>-0.2079</R20>
+            <R21>0.2366</R21>
+            <R22>0.9491</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_HairW_10">
+          <Properties>
+            <string name="Name">HairWeld_10</string>
+            <Ref name="Part0">RBX_HairP_10</Ref>
+            <Ref name="Part1">RBX_Head</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_HairP_11">
+        <Properties>
+          <string name="Name">HairTempleL</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.1843</R>
+            <G>0.1608</G>
+            <B>0.2353</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.1728</X>
+            <Y>0.5184</Y>
+            <Z>0.2496</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>-0.4800</X>
+            <Y>5.0968</Y>
+            <Z>-0.3072</Z>
+            <R00>0.9848</R00>
+            <R01>-0.1184</R01>
+            <R02>-0.1267</R02>
+            <R10>0.1035</R10>
+            <R11>0.9876</R11>
+            <R12>-0.1184</R12>
+            <R20>0.1392</R20>
+            <R21>0.1035</R21>
+            <R22>0.9848</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_HairW_11">
+          <Properties>
+            <string name="Name">HairWeld_11</string>
+            <Ref name="Part0">RBX_HairP_11</Ref>
+            <Ref name="Part1">RBX_Head</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_HairP_12">
+        <Properties>
+          <string name="Name">HairTempleR</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.1843</R>
+            <G>0.1608</G>
+            <B>0.2353</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.1728</X>
+            <Y>0.5184</Y>
+            <Z>0.2496</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.4800</X>
+            <Y>5.0968</Y>
+            <Z>-0.3072</Z>
+            <R00>0.9848</R00>
+            <R01>0.1184</R01>
+            <R02>0.1267</R02>
+            <R10>-0.1035</R10>
+            <R11>0.9876</R11>
+            <R12>-0.1184</R12>
+            <R20>-0.1392</R20>
+            <R21>0.1035</R21>
+            <R22>0.9848</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_HairW_12">
+          <Properties>
+            <string name="Name">HairWeld_12</string>
+            <Ref name="Part0">RBX_HairP_12</Ref>
             <Ref name="Part1">RBX_Head</Ref>
           </Properties>
         </Item>
@@ -1296,18 +1681,18 @@
           <token name="TopSurface">0</token>
           <token name="BottomSurface">0</token>
           <Color3 name="Color3uint8">
-            <R>0.7255</R>
-            <G>0.7255</G>
-            <B>0.7255</B>
+            <R>0.7451</R>
+            <G>0.7451</G>
+            <B>0.7451</B>
           </Color3>
           <Vector3 name="size">
-            <X>1.8490</X>
-            <Y>0.1584</Y>
-            <Z>0.9430</Z>
+            <X>1.6200</X>
+            <Y>0.1400</Y>
+            <Z>0.8736</Z>
           </Vector3>
           <CoordinateFrame name="CFrame">
             <X>0.0000</X>
-            <Y>2.8710</Y>
+            <Y>2.9520</Y>
             <Z>0.0000</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
@@ -1315,7 +1700,7 @@
             <R10>0.0000</R10>
             <R11>1.0000</R11>
             <R12>0.0000</R12>
-            <R20>0.0000</R20>
+            <R20>-0.0000</R20>
             <R21>0.0000</R21>
             <R22>1.0000</R22>
           </CoordinateFrame>
@@ -1328,9 +1713,9 @@
           </Properties>
         </Item>
       </Item>
-      <Item class="Part" referent="RBX_Skirt_F_0">
+      <Item class="Part" referent="RBX_SkirtS_0">
         <Properties>
-          <string name="Name">SkirtPanel_F_0</string>
+          <string name="Name">SkirtStripe_0</string>
           <bool name="Anchored">false</bool>
           <bool name="CanCollide">false</bool>
           <float name="Transparency">0.00</float>
@@ -1338,41 +1723,41 @@
           <token name="TopSurface">0</token>
           <token name="BottomSurface">0</token>
           <Color3 name="Color3uint8">
-            <R>0.3451</R>
-            <G>0.2588</G>
-            <B>0.2549</B>
+            <R>0.2353</R>
+            <G>0.1765</G>
+            <B>0.2275</B>
           </Color3>
           <Vector3 name="size">
-            <X>0.3956</X>
-            <Y>1.5692</Y>
-            <Z>0.1476</Z>
+            <X>0.3000</X>
+            <Y>1.9328</Y>
+            <Z>0.1400</Z>
           </Vector3>
           <CoordinateFrame name="CFrame">
-            <X>-0.7568</X>
-            <Y>2.0072</Y>
-            <Z>-0.4756</Z>
-            <R00>1.0000</R00>
-            <R01>0.0000</R01>
-            <R02>0.0000</R02>
+            <X>0.9300</X>
+            <Y>1.9156</Y>
+            <Z>0.0000</Z>
+            <R00>0.0000</R00>
+            <R01>0.1392</R01>
+            <R02>-0.9903</R02>
             <R10>0.0000</R10>
-            <R11>1.0000</R11>
-            <R12>0.0000</R12>
-            <R20>0.0000</R20>
-            <R21>0.0000</R21>
-            <R22>1.0000</R22>
+            <R11>0.9903</R11>
+            <R12>0.1392</R12>
+            <R20>1.0000</R20>
+            <R21>-0.0000</R21>
+            <R22>0.0000</R22>
           </CoordinateFrame>
         </Properties>
-        <Item class="WeldConstraint" referent="RBX_SkirtW_F_0">
+        <Item class="WeldConstraint" referent="RBX_SkirtW_0">
           <Properties>
-            <string name="Name">SkirtWeld_F_0</string>
-            <Ref name="Part0">RBX_Skirt_F_0</Ref>
+            <string name="Name">SkirtWeld_0</string>
+            <Ref name="Part0">RBX_SkirtS_0</Ref>
             <Ref name="Part1">RBX_LowerTorso</Ref>
           </Properties>
         </Item>
       </Item>
-      <Item class="Part" referent="RBX_Skirt_B_0">
+      <Item class="Part" referent="RBX_SkirtS_1">
         <Properties>
-          <string name="Name">SkirtPanel_B_0</string>
+          <string name="Name">SkirtStripe_1</string>
           <bool name="Anchored">false</bool>
           <bool name="CanCollide">false</bool>
           <float name="Transparency">0.00</float>
@@ -1380,41 +1765,125 @@
           <token name="TopSurface">0</token>
           <token name="BottomSurface">0</token>
           <Color3 name="Color3uint8">
-            <R>0.3451</R>
-            <G>0.2588</G>
-            <B>0.2549</B>
+            <R>0.2314</R>
+            <G>0.1725</G>
+            <B>0.2039</B>
           </Color3>
           <Vector3 name="size">
-            <X>0.3956</X>
-            <Y>1.5692</Y>
-            <Z>0.1476</Z>
+            <X>0.3000</X>
+            <Y>1.9328</Y>
+            <Z>0.1400</Z>
           </Vector3>
           <CoordinateFrame name="CFrame">
-            <X>-0.7568</X>
-            <Y>2.0072</Y>
+            <X>0.8592</X>
+            <Y>1.9156</Y>
+            <Z>0.1970</Z>
+            <R00>0.2235</R00>
+            <R01>0.1357</R01>
+            <R02>-0.9652</R02>
+            <R10>0.0000</R10>
+            <R11>0.9903</R11>
+            <R12>0.1392</R12>
+            <R20>0.9747</R20>
+            <R21>-0.0311</R21>
+            <R22>0.2213</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_1">
+          <Properties>
+            <string name="Name">SkirtWeld_1</string>
+            <Ref name="Part0">RBX_SkirtS_1</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_SkirtS_2">
+        <Properties>
+          <string name="Name">SkirtStripe_2</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.4235</R>
+            <G>0.3569</G>
+            <B>0.3725</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3000</X>
+            <Y>1.9328</Y>
+            <Z>0.1400</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.6576</X>
+            <Y>1.9156</Y>
+            <Z>0.3640</Z>
+            <R00>0.4843</R00>
+            <R01>0.1218</R01>
+            <R02>-0.8664</R02>
+            <R10>0.0000</R10>
+            <R11>0.9903</R11>
+            <R12>0.1392</R12>
+            <R20>0.8749</R20>
+            <R21>-0.0674</R21>
+            <R22>0.4796</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_2">
+          <Properties>
+            <string name="Name">SkirtWeld_2</string>
+            <Ref name="Part0">RBX_SkirtS_2</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_SkirtS_3">
+        <Properties>
+          <string name="Name">SkirtStripe_3</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.3804</R>
+            <G>0.3216</G>
+            <B>0.3373</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3000</X>
+            <Y>1.9328</Y>
+            <Z>0.1400</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.3559</X>
+            <Y>1.9156</Y>
             <Z>0.4756</Z>
-            <R00>1.0000</R00>
-            <R01>0.0000</R01>
-            <R02>0.0000</R02>
+            <R00>0.8007</R00>
+            <R01>0.0834</R01>
+            <R02>-0.5933</R02>
             <R10>0.0000</R10>
-            <R11>1.0000</R11>
-            <R12>0.0000</R12>
-            <R20>0.0000</R20>
-            <R21>0.0000</R21>
-            <R22>1.0000</R22>
+            <R11>0.9903</R11>
+            <R12>0.1392</R12>
+            <R20>0.5991</R20>
+            <R21>-0.1114</R21>
+            <R22>0.7929</R22>
           </CoordinateFrame>
         </Properties>
-        <Item class="WeldConstraint" referent="RBX_SkirtW_B_0">
+        <Item class="WeldConstraint" referent="RBX_SkirtW_3">
           <Properties>
-            <string name="Name">SkirtWeld_B_0</string>
-            <Ref name="Part0">RBX_Skirt_B_0</Ref>
+            <string name="Name">SkirtWeld_3</string>
+            <Ref name="Part0">RBX_SkirtS_3</Ref>
             <Ref name="Part1">RBX_LowerTorso</Ref>
           </Properties>
         </Item>
       </Item>
-      <Item class="Part" referent="RBX_Skirt_F_1">
+      <Item class="Part" referent="RBX_SkirtS_4">
         <Properties>
-          <string name="Name">SkirtPanel_F_1</string>
+          <string name="Name">SkirtStripe_4</string>
           <bool name="Anchored">false</bool>
           <bool name="CanCollide">false</bool>
           <float name="Transparency">0.00</float>
@@ -1422,125 +1891,41 @@
           <token name="TopSurface">0</token>
           <token name="BottomSurface">0</token>
           <Color3 name="Color3uint8">
-            <R>0.7647</R>
-            <G>0.6980</G>
-            <B>0.6745</B>
+            <R>0.3569</R>
+            <G>0.2980</G>
+            <B>0.3176</B>
           </Color3>
           <Vector3 name="size">
-            <X>0.3956</X>
-            <Y>1.5692</Y>
-            <Z>0.1476</Z>
-          </Vector3>
-          <CoordinateFrame name="CFrame">
-            <X>-0.3784</X>
-            <Y>2.0072</Y>
-            <Z>-0.4756</Z>
-            <R00>1.0000</R00>
-            <R01>0.0000</R01>
-            <R02>0.0000</R02>
-            <R10>0.0000</R10>
-            <R11>1.0000</R11>
-            <R12>0.0000</R12>
-            <R20>0.0000</R20>
-            <R21>0.0000</R21>
-            <R22>1.0000</R22>
-          </CoordinateFrame>
-        </Properties>
-        <Item class="WeldConstraint" referent="RBX_SkirtW_F_1">
-          <Properties>
-            <string name="Name">SkirtWeld_F_1</string>
-            <Ref name="Part0">RBX_Skirt_F_1</Ref>
-            <Ref name="Part1">RBX_LowerTorso</Ref>
-          </Properties>
-        </Item>
-      </Item>
-      <Item class="Part" referent="RBX_Skirt_B_1">
-        <Properties>
-          <string name="Name">SkirtPanel_B_1</string>
-          <bool name="Anchored">false</bool>
-          <bool name="CanCollide">false</bool>
-          <float name="Transparency">0.00</float>
-          <token name="Material">256</token>
-          <token name="TopSurface">0</token>
-          <token name="BottomSurface">0</token>
-          <Color3 name="Color3uint8">
-            <R>0.7647</R>
-            <G>0.6980</G>
-            <B>0.6745</B>
-          </Color3>
-          <Vector3 name="size">
-            <X>0.3956</X>
-            <Y>1.5692</Y>
-            <Z>0.1476</Z>
-          </Vector3>
-          <CoordinateFrame name="CFrame">
-            <X>-0.3784</X>
-            <Y>2.0072</Y>
-            <Z>0.4756</Z>
-            <R00>1.0000</R00>
-            <R01>0.0000</R01>
-            <R02>0.0000</R02>
-            <R10>0.0000</R10>
-            <R11>1.0000</R11>
-            <R12>0.0000</R12>
-            <R20>0.0000</R20>
-            <R21>0.0000</R21>
-            <R22>1.0000</R22>
-          </CoordinateFrame>
-        </Properties>
-        <Item class="WeldConstraint" referent="RBX_SkirtW_B_1">
-          <Properties>
-            <string name="Name">SkirtWeld_B_1</string>
-            <Ref name="Part0">RBX_Skirt_B_1</Ref>
-            <Ref name="Part1">RBX_LowerTorso</Ref>
-          </Properties>
-        </Item>
-      </Item>
-      <Item class="Part" referent="RBX_Skirt_F_2">
-        <Properties>
-          <string name="Name">SkirtPanel_F_2</string>
-          <bool name="Anchored">false</bool>
-          <bool name="CanCollide">false</bool>
-          <float name="Transparency">0.00</float>
-          <token name="Material">256</token>
-          <token name="TopSurface">0</token>
-          <token name="BottomSurface">0</token>
-          <Color3 name="Color3uint8">
-            <R>0.3451</R>
-            <G>0.2588</G>
-            <B>0.2549</B>
-          </Color3>
-          <Vector3 name="size">
-            <X>0.3956</X>
-            <Y>1.5692</Y>
-            <Z>0.1476</Z>
+            <X>0.3000</X>
+            <Y>1.9328</Y>
+            <Z>0.1400</Z>
           </Vector3>
           <CoordinateFrame name="CFrame">
             <X>0.0000</X>
-            <Y>2.0072</Y>
-            <Z>-0.4756</Z>
+            <Y>1.9156</Y>
+            <Z>0.5148</Z>
             <R00>1.0000</R00>
             <R01>0.0000</R01>
-            <R02>0.0000</R02>
+            <R02>-0.0000</R02>
             <R10>0.0000</R10>
-            <R11>1.0000</R11>
-            <R12>0.0000</R12>
+            <R11>0.9903</R11>
+            <R12>0.1392</R12>
             <R20>0.0000</R20>
-            <R21>0.0000</R21>
-            <R22>1.0000</R22>
+            <R21>-0.1392</R21>
+            <R22>0.9903</R22>
           </CoordinateFrame>
         </Properties>
-        <Item class="WeldConstraint" referent="RBX_SkirtW_F_2">
+        <Item class="WeldConstraint" referent="RBX_SkirtW_4">
           <Properties>
-            <string name="Name">SkirtWeld_F_2</string>
-            <Ref name="Part0">RBX_Skirt_F_2</Ref>
+            <string name="Name">SkirtWeld_4</string>
+            <Ref name="Part0">RBX_SkirtS_4</Ref>
             <Ref name="Part1">RBX_LowerTorso</Ref>
           </Properties>
         </Item>
       </Item>
-      <Item class="Part" referent="RBX_Skirt_B_2">
+      <Item class="Part" referent="RBX_SkirtS_5">
         <Properties>
-          <string name="Name">SkirtPanel_B_2</string>
+          <string name="Name">SkirtStripe_5</string>
           <bool name="Anchored">false</bool>
           <bool name="CanCollide">false</bool>
           <float name="Transparency">0.00</float>
@@ -1548,41 +1933,41 @@
           <token name="TopSurface">0</token>
           <token name="BottomSurface">0</token>
           <Color3 name="Color3uint8">
-            <R>0.3451</R>
-            <G>0.2588</G>
-            <B>0.2549</B>
+            <R>0.5020</R>
+            <G>0.4471</G>
+            <B>0.4745</B>
           </Color3>
           <Vector3 name="size">
-            <X>0.3956</X>
-            <Y>1.5692</Y>
-            <Z>0.1476</Z>
+            <X>0.3000</X>
+            <Y>1.9328</Y>
+            <Z>0.1400</Z>
           </Vector3>
           <CoordinateFrame name="CFrame">
-            <X>0.0000</X>
-            <Y>2.0072</Y>
+            <X>-0.3559</X>
+            <Y>1.9156</Y>
             <Z>0.4756</Z>
-            <R00>1.0000</R00>
-            <R01>0.0000</R01>
-            <R02>0.0000</R02>
+            <R00>0.8007</R00>
+            <R01>-0.0834</R01>
+            <R02>0.5933</R02>
             <R10>0.0000</R10>
-            <R11>1.0000</R11>
-            <R12>0.0000</R12>
-            <R20>0.0000</R20>
-            <R21>0.0000</R21>
-            <R22>1.0000</R22>
+            <R11>0.9903</R11>
+            <R12>0.1392</R12>
+            <R20>-0.5991</R20>
+            <R21>-0.1114</R21>
+            <R22>0.7929</R22>
           </CoordinateFrame>
         </Properties>
-        <Item class="WeldConstraint" referent="RBX_SkirtW_B_2">
+        <Item class="WeldConstraint" referent="RBX_SkirtW_5">
           <Properties>
-            <string name="Name">SkirtWeld_B_2</string>
-            <Ref name="Part0">RBX_Skirt_B_2</Ref>
+            <string name="Name">SkirtWeld_5</string>
+            <Ref name="Part0">RBX_SkirtS_5</Ref>
             <Ref name="Part1">RBX_LowerTorso</Ref>
           </Properties>
         </Item>
       </Item>
-      <Item class="Part" referent="RBX_Skirt_F_3">
+      <Item class="Part" referent="RBX_SkirtS_6">
         <Properties>
-          <string name="Name">SkirtPanel_F_3</string>
+          <string name="Name">SkirtStripe_6</string>
           <bool name="Anchored">false</bool>
           <bool name="CanCollide">false</bool>
           <float name="Transparency">0.00</float>
@@ -1590,41 +1975,251 @@
           <token name="TopSurface">0</token>
           <token name="BottomSurface">0</token>
           <Color3 name="Color3uint8">
-            <R>0.7647</R>
-            <G>0.6980</G>
-            <B>0.6745</B>
+            <R>0.4392</R>
+            <G>0.3882</G>
+            <B>0.4078</B>
           </Color3>
           <Vector3 name="size">
-            <X>0.3956</X>
-            <Y>1.5692</Y>
-            <Z>0.1476</Z>
+            <X>0.3000</X>
+            <Y>1.9328</Y>
+            <Z>0.1400</Z>
           </Vector3>
           <CoordinateFrame name="CFrame">
-            <X>0.3784</X>
-            <Y>2.0072</Y>
+            <X>-0.6576</X>
+            <Y>1.9156</Y>
+            <Z>0.3640</Z>
+            <R00>0.4843</R00>
+            <R01>-0.1218</R01>
+            <R02>0.8664</R02>
+            <R10>0.0000</R10>
+            <R11>0.9903</R11>
+            <R12>0.1392</R12>
+            <R20>-0.8749</R20>
+            <R21>-0.0674</R21>
+            <R22>0.4796</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_6">
+          <Properties>
+            <string name="Name">SkirtWeld_6</string>
+            <Ref name="Part0">RBX_SkirtS_6</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_SkirtS_7">
+        <Properties>
+          <string name="Name">SkirtStripe_7</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.4392</R>
+            <G>0.3843</G>
+            <B>0.4078</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3000</X>
+            <Y>1.9328</Y>
+            <Z>0.1400</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>-0.8592</X>
+            <Y>1.9156</Y>
+            <Z>0.1970</Z>
+            <R00>0.2235</R00>
+            <R01>-0.1357</R01>
+            <R02>0.9652</R02>
+            <R10>0.0000</R10>
+            <R11>0.9903</R11>
+            <R12>0.1392</R12>
+            <R20>-0.9747</R20>
+            <R21>-0.0311</R21>
+            <R22>0.2213</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_7">
+          <Properties>
+            <string name="Name">SkirtWeld_7</string>
+            <Ref name="Part0">RBX_SkirtS_7</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_SkirtS_8">
+        <Properties>
+          <string name="Name">SkirtStripe_8</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.4392</R>
+            <G>0.3843</G>
+            <B>0.4078</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3000</X>
+            <Y>1.9328</Y>
+            <Z>0.1400</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>-0.9300</X>
+            <Y>1.9156</Y>
+            <Z>0.0000</Z>
+            <R00>0.0000</R00>
+            <R01>-0.1392</R01>
+            <R02>0.9903</R02>
+            <R10>0.0000</R10>
+            <R11>0.9903</R11>
+            <R12>0.1392</R12>
+            <R20>-1.0000</R20>
+            <R21>-0.0000</R21>
+            <R22>0.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_8">
+          <Properties>
+            <string name="Name">SkirtWeld_8</string>
+            <Ref name="Part0">RBX_SkirtS_8</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_SkirtS_9">
+        <Properties>
+          <string name="Name">SkirtStripe_9</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.4392</R>
+            <G>0.3882</G>
+            <B>0.4078</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3000</X>
+            <Y>1.9328</Y>
+            <Z>0.1400</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>-0.8592</X>
+            <Y>1.9156</Y>
+            <Z>-0.1970</Z>
+            <R00>-0.2235</R00>
+            <R01>-0.1357</R01>
+            <R02>0.9652</R02>
+            <R10>-0.0000</R10>
+            <R11>0.9903</R11>
+            <R12>0.1392</R12>
+            <R20>-0.9747</R20>
+            <R21>0.0311</R21>
+            <R22>-0.2213</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_9">
+          <Properties>
+            <string name="Name">SkirtWeld_9</string>
+            <Ref name="Part0">RBX_SkirtS_9</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_SkirtS_10">
+        <Properties>
+          <string name="Name">SkirtStripe_10</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.5020</R>
+            <G>0.4471</G>
+            <B>0.4745</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3000</X>
+            <Y>1.9328</Y>
+            <Z>0.1400</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>-0.6576</X>
+            <Y>1.9156</Y>
+            <Z>-0.3640</Z>
+            <R00>-0.4843</R00>
+            <R01>-0.1218</R01>
+            <R02>0.8664</R02>
+            <R10>-0.0000</R10>
+            <R11>0.9903</R11>
+            <R12>0.1392</R12>
+            <R20>-0.8749</R20>
+            <R21>0.0674</R21>
+            <R22>-0.4796</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_10">
+          <Properties>
+            <string name="Name">SkirtWeld_10</string>
+            <Ref name="Part0">RBX_SkirtS_10</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_SkirtS_11">
+        <Properties>
+          <string name="Name">SkirtStripe_11</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.3569</R>
+            <G>0.2980</G>
+            <B>0.3176</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3000</X>
+            <Y>1.9328</Y>
+            <Z>0.1400</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>-0.3559</X>
+            <Y>1.9156</Y>
             <Z>-0.4756</Z>
-            <R00>1.0000</R00>
-            <R01>0.0000</R01>
-            <R02>0.0000</R02>
-            <R10>0.0000</R10>
-            <R11>1.0000</R11>
-            <R12>0.0000</R12>
-            <R20>0.0000</R20>
-            <R21>0.0000</R21>
-            <R22>1.0000</R22>
+            <R00>-0.8007</R00>
+            <R01>-0.0834</R01>
+            <R02>0.5933</R02>
+            <R10>-0.0000</R10>
+            <R11>0.9903</R11>
+            <R12>0.1392</R12>
+            <R20>-0.5991</R20>
+            <R21>0.1114</R21>
+            <R22>-0.7929</R22>
           </CoordinateFrame>
         </Properties>
-        <Item class="WeldConstraint" referent="RBX_SkirtW_F_3">
+        <Item class="WeldConstraint" referent="RBX_SkirtW_11">
           <Properties>
-            <string name="Name">SkirtWeld_F_3</string>
-            <Ref name="Part0">RBX_Skirt_F_3</Ref>
+            <string name="Name">SkirtWeld_11</string>
+            <Ref name="Part0">RBX_SkirtS_11</Ref>
             <Ref name="Part1">RBX_LowerTorso</Ref>
           </Properties>
         </Item>
       </Item>
-      <Item class="Part" referent="RBX_Skirt_B_3">
+      <Item class="Part" referent="RBX_SkirtS_12">
         <Properties>
-          <string name="Name">SkirtPanel_B_3</string>
+          <string name="Name">SkirtStripe_12</string>
           <bool name="Anchored">false</bool>
           <bool name="CanCollide">false</bool>
           <float name="Transparency">0.00</float>
@@ -1632,41 +2227,41 @@
           <token name="TopSurface">0</token>
           <token name="BottomSurface">0</token>
           <Color3 name="Color3uint8">
-            <R>0.7647</R>
-            <G>0.6980</G>
-            <B>0.6745</B>
+            <R>0.3804</R>
+            <G>0.3216</G>
+            <B>0.3373</B>
           </Color3>
           <Vector3 name="size">
-            <X>0.3956</X>
-            <Y>1.5692</Y>
-            <Z>0.1476</Z>
+            <X>0.3000</X>
+            <Y>1.9328</Y>
+            <Z>0.1400</Z>
           </Vector3>
           <CoordinateFrame name="CFrame">
-            <X>0.3784</X>
-            <Y>2.0072</Y>
-            <Z>0.4756</Z>
-            <R00>1.0000</R00>
-            <R01>0.0000</R01>
+            <X>-0.0000</X>
+            <Y>1.9156</Y>
+            <Z>-0.5148</Z>
+            <R00>-1.0000</R00>
+            <R01>-0.0000</R01>
             <R02>0.0000</R02>
-            <R10>0.0000</R10>
-            <R11>1.0000</R11>
-            <R12>0.0000</R12>
-            <R20>0.0000</R20>
-            <R21>0.0000</R21>
-            <R22>1.0000</R22>
+            <R10>-0.0000</R10>
+            <R11>0.9903</R11>
+            <R12>0.1392</R12>
+            <R20>-0.0000</R20>
+            <R21>0.1392</R21>
+            <R22>-0.9903</R22>
           </CoordinateFrame>
         </Properties>
-        <Item class="WeldConstraint" referent="RBX_SkirtW_B_3">
+        <Item class="WeldConstraint" referent="RBX_SkirtW_12">
           <Properties>
-            <string name="Name">SkirtWeld_B_3</string>
-            <Ref name="Part0">RBX_Skirt_B_3</Ref>
+            <string name="Name">SkirtWeld_12</string>
+            <Ref name="Part0">RBX_SkirtS_12</Ref>
             <Ref name="Part1">RBX_LowerTorso</Ref>
           </Properties>
         </Item>
       </Item>
-      <Item class="Part" referent="RBX_Skirt_F_4">
+      <Item class="Part" referent="RBX_SkirtS_13">
         <Properties>
-          <string name="Name">SkirtPanel_F_4</string>
+          <string name="Name">SkirtStripe_13</string>
           <bool name="Anchored">false</bool>
           <bool name="CanCollide">false</bool>
           <float name="Transparency">0.00</float>
@@ -1674,41 +2269,41 @@
           <token name="TopSurface">0</token>
           <token name="BottomSurface">0</token>
           <Color3 name="Color3uint8">
-            <R>0.3451</R>
-            <G>0.2588</G>
-            <B>0.2549</B>
+            <R>0.4235</R>
+            <G>0.3569</G>
+            <B>0.3725</B>
           </Color3>
           <Vector3 name="size">
-            <X>0.3956</X>
-            <Y>1.5692</Y>
-            <Z>0.1476</Z>
+            <X>0.3000</X>
+            <Y>1.9328</Y>
+            <Z>0.1400</Z>
           </Vector3>
           <CoordinateFrame name="CFrame">
-            <X>0.7568</X>
-            <Y>2.0072</Y>
+            <X>0.3559</X>
+            <Y>1.9156</Y>
             <Z>-0.4756</Z>
-            <R00>1.0000</R00>
-            <R01>0.0000</R01>
-            <R02>0.0000</R02>
-            <R10>0.0000</R10>
-            <R11>1.0000</R11>
-            <R12>0.0000</R12>
-            <R20>0.0000</R20>
-            <R21>0.0000</R21>
-            <R22>1.0000</R22>
+            <R00>-0.8007</R00>
+            <R01>0.0834</R01>
+            <R02>-0.5933</R02>
+            <R10>-0.0000</R10>
+            <R11>0.9903</R11>
+            <R12>0.1392</R12>
+            <R20>0.5991</R20>
+            <R21>0.1114</R21>
+            <R22>-0.7929</R22>
           </CoordinateFrame>
         </Properties>
-        <Item class="WeldConstraint" referent="RBX_SkirtW_F_4">
+        <Item class="WeldConstraint" referent="RBX_SkirtW_13">
           <Properties>
-            <string name="Name">SkirtWeld_F_4</string>
-            <Ref name="Part0">RBX_Skirt_F_4</Ref>
+            <string name="Name">SkirtWeld_13</string>
+            <Ref name="Part0">RBX_SkirtS_13</Ref>
             <Ref name="Part1">RBX_LowerTorso</Ref>
           </Properties>
         </Item>
       </Item>
-      <Item class="Part" referent="RBX_Skirt_B_4">
+      <Item class="Part" referent="RBX_SkirtS_14">
         <Properties>
-          <string name="Name">SkirtPanel_B_4</string>
+          <string name="Name">SkirtStripe_14</string>
           <bool name="Anchored">false</bool>
           <bool name="CanCollide">false</bool>
           <float name="Transparency">0.00</float>
@@ -1716,37 +2311,163 @@
           <token name="TopSurface">0</token>
           <token name="BottomSurface">0</token>
           <Color3 name="Color3uint8">
-            <R>0.3451</R>
-            <G>0.2588</G>
-            <B>0.2549</B>
+            <R>0.2314</R>
+            <G>0.1725</G>
+            <B>0.2039</B>
           </Color3>
           <Vector3 name="size">
-            <X>0.3956</X>
-            <Y>1.5692</Y>
-            <Z>0.1476</Z>
+            <X>0.3000</X>
+            <Y>1.9328</Y>
+            <Z>0.1400</Z>
           </Vector3>
           <CoordinateFrame name="CFrame">
-            <X>0.7568</X>
-            <Y>2.0072</Y>
-            <Z>0.4756</Z>
-            <R00>1.0000</R00>
-            <R01>0.0000</R01>
-            <R02>0.0000</R02>
-            <R10>0.0000</R10>
-            <R11>1.0000</R11>
-            <R12>0.0000</R12>
-            <R20>0.0000</R20>
-            <R21>0.0000</R21>
-            <R22>1.0000</R22>
+            <X>0.6576</X>
+            <Y>1.9156</Y>
+            <Z>-0.3640</Z>
+            <R00>-0.4843</R00>
+            <R01>0.1218</R01>
+            <R02>-0.8664</R02>
+            <R10>-0.0000</R10>
+            <R11>0.9903</R11>
+            <R12>0.1392</R12>
+            <R20>0.8749</R20>
+            <R21>0.0674</R21>
+            <R22>-0.4796</R22>
           </CoordinateFrame>
         </Properties>
-        <Item class="WeldConstraint" referent="RBX_SkirtW_B_4">
+        <Item class="WeldConstraint" referent="RBX_SkirtW_14">
           <Properties>
-            <string name="Name">SkirtWeld_B_4</string>
-            <Ref name="Part0">RBX_Skirt_B_4</Ref>
+            <string name="Name">SkirtWeld_14</string>
+            <Ref name="Part0">RBX_SkirtS_14</Ref>
             <Ref name="Part1">RBX_LowerTorso</Ref>
           </Properties>
         </Item>
+      </Item>
+      <Item class="Part" referent="RBX_SkirtS_15">
+        <Properties>
+          <string name="Name">SkirtStripe_15</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.2353</R>
+            <G>0.1765</G>
+            <B>0.2275</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3000</X>
+            <Y>1.9328</Y>
+            <Z>0.1400</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.8592</X>
+            <Y>1.9156</Y>
+            <Z>-0.1970</Z>
+            <R00>-0.2235</R00>
+            <R01>0.1357</R01>
+            <R02>-0.9652</R02>
+            <R10>-0.0000</R10>
+            <R11>0.9903</R11>
+            <R12>0.1392</R12>
+            <R20>0.9747</R20>
+            <R21>0.0311</R21>
+            <R22>-0.2213</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_15">
+          <Properties>
+            <string name="Name">SkirtWeld_15</string>
+            <Ref name="Part0">RBX_SkirtS_15</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Sole_L">
+      <Properties>
+        <string name="Name">LFootSole</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <float name="Transparency">0.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.9216</R>
+          <G>0.9216</G>
+          <B>0.9216</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>0.7548</X>
+          <Y>0.0952</Y>
+          <Z>0.8360</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>-0.3800</X>
+          <Y>0.0476</Y>
+          <Z>-0.0304</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>-0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_SoleW_L">
+        <Properties>
+          <string name="Name">SoleWeld_L</string>
+          <Ref name="Part0">RBX_Sole_L</Ref>
+          <Ref name="Part1">RBX_LeftFoot</Ref>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Sole_R">
+      <Properties>
+        <string name="Name">RFootSole</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <float name="Transparency">0.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.9216</R>
+          <G>0.9216</G>
+          <B>0.9216</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>0.7548</X>
+          <Y>0.0952</Y>
+          <Z>0.8360</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0.3800</X>
+          <Y>0.0476</Y>
+          <Z>-0.0304</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>-0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="WeldConstraint" referent="RBX_SoleW_R">
+        <Properties>
+          <string name="Name">SoleWeld_R</string>
+          <Ref name="Part0">RBX_Sole_R</Ref>
+          <Ref name="Part1">RBX_RightFoot</Ref>
+        </Properties>
       </Item>
     </Item>
   </Item>
