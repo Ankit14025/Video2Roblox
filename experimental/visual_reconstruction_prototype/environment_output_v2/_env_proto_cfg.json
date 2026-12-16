@@ -1,0 +1,85 @@
+{
+  "source_frame": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\projects\\029f62722118\\environment\\environment_materials\\background_plate.png",
+  "image_size": [
+    768,
+    432
+  ],
+  "horizon_y_norm": 0.478,
+  "mean_plank_tilt": 0.4452,
+  "room_dimensions_studs": [
+    25.78,
+    10.6,
+    17.53
+  ],
+  "floor_rgb": [
+    103,
+    59,
+    46
+  ],
+  "wall_rgb": [
+    151,
+    144,
+    163
+  ],
+  "door_rgb": [
+    89,
+    60,
+    43
+  ],
+  "floor_tex_path": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\environment_output_v2\\textures\\floor_planks_video.png",
+  "wall_tex_path": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\environment_output_v2\\textures\\wall_plaster_video.png",
+  "detected_windows": [
+    {
+      "name": "Window_1",
+      "x": -8.95,
+      "y_up": 7.39,
+      "w": 3.51,
+      "h": 4.2,
+      "img_x_norm": 0.153
+    },
+    {
+      "name": "Window_2",
+      "x": 9.45,
+      "y_up": 6.4,
+      "w": 4.21,
+      "h": 5.36,
+      "img_x_norm": 0.8665
+    }
+  ],
+  "column_x_norm": 0.5456,
+  "column_x_studs": 1.68,
+  "mean_luminance": 108.76,
+  "brightness_scale": 1.036,
+  "camera_estimate": {
+    "lens_mm": 20.5,
+    "location_blender": [
+      -8.01,
+      -11.92,
+      7.63
+    ],
+    "target_blender": [
+      -0.6,
+      6.14,
+      2.54
+    ]
+  },
+  "estimation_provenance": {
+    "estimated_from_image": [
+      "horizon_y_norm (HoughLinesP)",
+      "mean_plank_tilt (floor HoughLinesP)",
+      "room_w, room_h, room_d (derived from aspect ratio & horizon_y_norm)",
+      "detected_windows (contours + cool glass fallback)",
+      "column_x_norm & column_x_studs (Sobel_x peak)",
+      "floor_rgb, wall_rgb, door_rgb, floor_planks_video.png, wall_plaster_video.png",
+      "mean_luminance & brightness_scale"
+    ],
+    "assumed_or_calibrated": [
+      "14.5_stud_per_unit_aspect anchor (calibrated to 5.0-stud R15 human height)",
+      "lens_mm=20.5 (wide-angle indoor surveillance camera prior)",
+      "4th_wall_behind_camera (unobserved)"
+    ]
+  },
+  "glb_path": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\environment_output_v2\\env_proto_v2.glb",
+  "fbx_path": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\environment_output_v2\\env_proto_v2.fbx",
+  "render_matched": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\environment_output_v2\\env_matched_perspective.png"
+}

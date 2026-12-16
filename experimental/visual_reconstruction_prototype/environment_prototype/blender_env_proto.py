@@ -1,4 +1,4 @@
-"""Blender 5.3.0 prototype: video-driven environment with real floor/wall textures & matched camera."""
+"""Blender 5.3.0 environment prototype v2: dual windows, image-measured layout & lighting."""
 
 import json
 import math
@@ -50,12 +50,11 @@ def _plane(name: str, loc: tuple[float, float, float], size_xy: tuple[float, flo
     return obj
 
 
-def _box(name: str, loc: tuple[float, float, float], size: tuple[float, float, float], mat, rot_z: float = 0.0):
+def _box(name: str, loc: tuple[float, float, float], size: tuple[float, float, float], mat):
     bpy.ops.mesh.primitive_cube_add(size=1.0, location=loc)
     obj = bpy.context.active_object
     obj.name = name
     obj.scale = size
-    obj.rotation_euler = (0.0, 0.0, math.radians(rot_z))
     bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
     obj.data.materials.append(mat)
     return obj
@@ -67,64 +66,65 @@ def main() -> None:
     bpy.ops.wm.read_factory_settings(use_empty=True)
 
     rw, rh, rd = cfg["room_dimensions_studs"]
-    m_floor = _mat("FloorPlanks", cfg["floor_rgb"], roughness=0.34, tex_path=cfg["floor_tex_path"], uv_scale=3.0)
-    m_wall = _mat("WallPlaster", cfg["wall_rgb"], roughness=0.82, tex_path=cfg["wall_tex_path"], uv_scale=2.0)
-    m_trim = _mat("WoodBaseboard", [92, 54, 34], roughness=0.55)
-    m_frame = _mat("WindowFrame", [42, 44, 50], roughness=0.60)
-    m_glass = _mat("FrostedGlass", [195, 210, 226], roughness=0.25, emission=1.15)
-    m_door = _mat("WoodDoor", cfg["door_rgb"], roughness=0.52)
+    b_scale = float(cfg.get("brightness_scale", 1.1))
+
+    m_floor = _mat("FloorPlanks", cfg["floor_rgb"], roughness=0.30, tex_path=cfg["floor_tex_path"], uv_scale=3.2)
+    m_wall = _mat("WallPlaster", cfg["wall_rgb"], roughness=0.80, tex_path=cfg["wall_tex_path"], uv_scale=2.0)
+    m_trim = _mat("WoodBaseboard", [102, 58, 34], roughness=0.52)
+    m_frame = _mat("WindowFrame", [44, 46, 52], roughness=0.58)
+    m_glass = _mat("FrostedGlass", [198, 212, 228], roughness=0.22, emission=1.35)
+    m_door = _mat("WoodDoor", cfg["door_rgb"], roughness=0.50)
     m_lamp = _mat("RedPendantLamp", [135, 32, 36], roughness=0.45)
 
-    # Floor & Walls (UV-mapped planes for crisp real video textures)
+    # Room shell
     _plane("Floor", (0, 0, 0.0), (rw, rd), (0, 0, 0), m_floor)
     _plane("BackWall", (0, rd * 0.5, rh * 0.5), (rw, rh), (90, 0, 0), m_wall)
     _plane("LeftWall", (-rw * 0.5, 0, rh * 0.5), (rd, rh), (90, 0, 90), m_wall)
     _plane("RightWall", (rw * 0.5, 0, rh * 0.5), (rd, rh), (90, 0, -90), m_wall)
     _box("Ceiling", (0, 0, rh), (rw, rd, 0.3), m_wall)
 
-    # Baseboard trim along back & side walls
+    # Baseboards
     _box("BaseboardBack", (0, rd * 0.5 - 0.05, 0.22), (rw, 0.10, 0.44), m_trim)
     _box("BaseboardLeft", (-rw * 0.5 + 0.05, 0, 0.22), (0.10, rd, 0.44), m_trim)
     _box("BaseboardRight", (rw * 0.5 - 0.05, 0, 0.22), (0.10, rd, 0.44), m_trim)
 
-    # Center-left structural column (visible in real_people.mp4)
-    _box("StructuralColumn", (-1.8, rd * 0.5 - 0.35, rh * 0.5), (1.35, 0.85, rh), m_wall)
+    # Image-measured structural column
+    col_x = float(cfg["column_x_studs"])
+    _box("StructuralColumn", (col_x, rd * 0.5 - 0.35, rh * 0.5), (1.30, 0.80, rh), m_wall)
 
-    # Foreground right doorway pillar + left corner pilaster
-    _box("ForegroundRightPillar", (rw * 0.5 - 1.2, -5.8, rh * 0.5), (2.2, 2.0, rh), m_wall)
-    _box("LeftDoorFrame", (-rw * 0.5 + 1.5, rd * 0.5 - 0.15, 3.8), (2.8, 0.25, 7.6), m_door)
+    # Left wooden door positioned on far-left back/left corner + foreground doorway pillars
+    _box("LeftWoodenDoor", (-rw * 0.5 + 1.3, rd * 0.5 - 0.12, 3.8), (2.4, 0.22, 7.6), m_door)
+    _box("ForegroundRightPillar", (rw * 0.5 - 1.1, -rd * 0.36, rh * 0.5), (2.0, 1.8, rh), m_wall)
+    _box("ForegroundLeftTrim", (-rw * 0.5 + 0.6, -rd * 0.38, rh * 0.5), (1.2, 1.4, rh), m_wall)
 
-    # Detected Frosted Windows with Dark Charcoal Frames & Cool Glow
+    # Render ALL detected windows (both left & right!)
     for winfo in cfg["detected_windows"]:
-        wx = winfo["x"]
-        wy = winfo["y_up"]
-        ww = winfo["w"]
-        wh = winfo["h"]
-        _box(f"{winfo['name']}_Frame", (wx, rd * 0.5 - 0.08, wy), (ww + 0.35, 0.16, wh + 0.35), m_frame)
+        wx, wy, ww, wh = winfo["x"], winfo["y_up"], winfo["w"], winfo["h"]
+        _box(f"{winfo['name']}_Frame", (wx, rd * 0.5 - 0.08, wy), (ww + 0.38, 0.16, wh + 0.38), m_frame)
         _box(f"{winfo['name']}_Glass", (wx, rd * 0.5 - 0.12, wy), (ww, 0.08, wh), m_glass)
 
-    # Top-right dark red pendant light fixture
-    bpy.ops.mesh.primitive_cone_add(vertices=20, radius1=0.65, radius2=0.15, depth=0.55, location=(rw * 0.5 - 2.4, -2.5, rh - 1.2))
+    # Top-right red pendant ceiling fixture
+    bpy.ops.mesh.primitive_cone_add(vertices=20, radius1=0.70, radius2=0.16, depth=0.60, location=(rw * 0.5 - 2.6, -rd * 0.22, rh - 1.3))
     lamp = bpy.context.active_object
     lamp.name = "PendantLamp"
     lamp.data.materials.append(m_lamp)
 
-    # Export GLB & FBX
     bpy.ops.export_scene.gltf(filepath=cfg["glb_path"], export_format="GLB")
     bpy.ops.export_scene.fbx(filepath=cfg["fbx_path"], use_selection=False)
 
-    # EEVEE Lighting matching indoor room + cool window fill
+    # Brightness-calibrated EEVEE lighting matching original indoor exposure
     scene = bpy.context.scene
     scene.render.engine = "BLENDER_EEVEE"
     for loc, eng, col in (
-        ((0.0, 0.0, rh - 1.0), 650.0, (1.0, 0.94, 0.88)),
-        ((-6.5, rd * 0.5 - 1.2, 6.2), 260.0, (0.84, 0.92, 1.0)),
-        ((6.5, rd * 0.5 - 1.2, 6.2), 260.0, (0.84, 0.92, 1.0)),
+        ((0.0, -1.0, rh - 0.8), 1150.0 * b_scale, (1.0, 0.95, 0.90)),
+        ((-6.5, rd * 0.5 - 1.4, 6.2), 380.0 * b_scale, (0.85, 0.93, 1.0)),
+        ((6.5, rd * 0.5 - 1.4, 6.2), 380.0 * b_scale, (0.85, 0.93, 1.0)),
+        ((0.0, -rd * 0.45, 5.5), 450.0 * b_scale, (1.0, 0.96, 0.92)),
     ):
         ld = bpy.data.lights.new("EnvLight", type="POINT")
         ld.energy = eng
         ld.color = col
-        ld.shadow_soft_size = 1.2
+        ld.shadow_soft_size = 1.5
         lo = bpy.data.objects.new("EnvLight", ld)
         lo.location = loc
         bpy.context.collection.objects.link(lo)
@@ -134,7 +134,7 @@ def main() -> None:
     if scene.world is None:
         scene.world = bpy.data.worlds.new("World")
     scene.world.use_nodes = False
-    scene.world.color = (0.10, 0.09, 0.09)
+    scene.world.color = (0.18, 0.17, 0.17)
 
     cam_data = bpy.data.cameras.new("MatchedCam")
     cam_data.lens = float(cfg["camera_estimate"]["lens_mm"])
@@ -147,12 +147,6 @@ def main() -> None:
     cam_obj.location = loc
     cam_obj.rotation_euler = (tgt - loc).to_track_quat("-Z", "Y").to_euler()
     scene.render.filepath = cfg["render_matched"]
-    bpy.ops.render.render(write_still=True)
-
-    # Top overview render
-    cam_obj.location = Vector((0.0, -0.01, rh - 0.5))
-    cam_obj.rotation_euler = (Vector((0.0, 0.0, 0.0)) - cam_obj.location).to_track_quat("-Z", "Y").to_euler()
-    scene.render.filepath = cfg["render_overview"]
     bpy.ops.render.render(write_still=True)
 
 

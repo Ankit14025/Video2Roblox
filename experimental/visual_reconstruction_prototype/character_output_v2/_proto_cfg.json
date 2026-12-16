@@ -1,0 +1,49 @@
+{
+  "character_id": "unresolved_001_v2",
+  "proportions": {
+    "BodyHeightScale": 0.99,
+    "BodyWidthScale": 0.816,
+    "BodyDepthScale": 0.751,
+    "HeadScale": 0.954,
+    "measured_shoulder_to_height": 0.2916,
+    "measured_hip_to_height": 0.3083
+  },
+  "upper_texture_path": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\character_output_v2\\textures\\upper_garment_texture.png",
+  "lower_texture_path": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\character_output_v2\\textures\\lower_garment_texture.png",
+  "hair_rgb": [
+    47,
+    41,
+    60
+  ],
+  "skin_rgb": [
+    85,
+    49,
+    43
+  ],
+  "skin_observed_from_video": true,
+  "upper_rgb": [
+    60,
+    61,
+    91
+  ],
+  "lower_rgb": [
+    121,
+    94,
+    96
+  ],
+  "shoe_rgb": [
+    82,
+    46,
+    45
+  ],
+  "detected_garment_splits": {
+    "median_head_end": 0.136,
+    "median_waist_y": 0.452,
+    "median_skirt_end": 0.794
+  },
+  "glb_path": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\character_output_v2\\unresolved_001_v2.glb",
+  "fbx_path": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\character_output_v2\\unresolved_001_v2.fbx",
+  "render_rear_3q": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\character_output_v2\\render_rear_3q.png",
+  "render_side": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\character_output_v2\\render_side.png",
+  "render_front": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\character_output_v2\\render_front.png"
+}

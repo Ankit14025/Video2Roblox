@@ -1,4 +1,4 @@
-"""Blender 5.3.0 prototype: sculpted R15 character with UV garment textures & EEVEE renders."""
+"""Blender 5.3.0 character prototype v2: organic R15 geometry, layered hair, matching rear/side renders."""
 
 import json
 import math
@@ -30,34 +30,48 @@ def _mat(name: str, rgb: list[int], roughness: float = 0.70, tex_path: str | Non
     return m
 
 
-def _smooth_obj(obj):
+def _smooth_and_subsurf(obj, levels: int = 1):
     for p in obj.data.polygons:
         p.use_smooth = True
+    if levels > 0:
+        mod = obj.modifiers.new("Subsurf", "SUBSURF")
+        mod.levels = levels
+        mod.render_levels = levels
 
 
-def _skin_to_bone(obj, arm_obj, bone_name: str):
-    vg = obj.vertex_groups.new(name=bone_name)
+def _skin(obj, arm_obj, bone: str):
+    vg = obj.vertex_groups.new(name=bone)
     vg.add([v.index for v in obj.data.vertices], 1.0, "REPLACE")
     obj.parent = arm_obj
     mod = obj.modifiers.new("Armature", "ARMATURE")
     mod.object = arm_obj
 
 
-def _uv_cylinder_project(obj, vertical: bool = True):
-    """Assign clean cylindrical UVs so vertical garment stripes stay strictly vertical."""
+def _uv_cyl(obj):
     mesh = obj.data
     if not mesh.uv_layers:
         mesh.uv_layers.new(name="UVMap")
-    uv_layer = mesh.uv_layers.active.data
+    uv = mesh.uv_layers.active.data
     zs = [v.co.z for v in mesh.vertices]
-    z_min, z_max = min(zs), max(zs)
-    z_span = max(1e-5, z_max - z_min)
+    z0, z1 = min(zs), max(zs)
+    span = max(1e-5, z1 - z0)
     for poly in mesh.polygons:
-        for loop_idx in poly.loop_indices:
-            v = mesh.vertices[mesh.loops[loop_idx].vertex_index]
+        for li in poly.loop_indices:
+            v = mesh.vertices[mesh.loops[li].vertex_index]
             u = (math.atan2(v.co.y, v.co.x) + math.pi) / (2.0 * math.pi)
-            v_coord = (v.co.z - z_min) / z_span
-            uv_layer[loop_idx].uv = (u, v_coord) if vertical else (v_coord, u)
+            uv[li].uv = (u, (v.co.z - z0) / span)
+
+
+def _organic_limb(name: str, loc: tuple[float, float, float], r_top: float, r_bot: float, depth: float, rot_y_deg: float, mat, arm_obj, bone: str):
+    bpy.ops.mesh.primitive_cone_add(vertices=20, radius1=r_bot, radius2=r_top, depth=depth, location=loc)
+    obj = bpy.context.active_object
+    obj.name = name
+    obj.rotation_euler = (0.0, math.radians(rot_y_deg), 0.0)
+    _smooth_and_subsurf(obj, 1)
+    obj.data.materials.append(mat)
+    _uv_cyl(obj)
+    _skin(obj, arm_obj, bone)
+    return obj
 
 
 def main() -> None:
@@ -72,12 +86,12 @@ def main() -> None:
     hds = float(props["HeadScale"])
 
     mat_skin = _mat("Skin", cfg["skin_rgb"], 0.55)
-    mat_hair = _mat("Hair", cfg["hair_rgb"], 0.60)
+    mat_hair = _mat("Hair", cfg["hair_rgb"], 0.58)
     mat_upper = _mat("UpperClothing", cfg["upper_rgb"], 0.78, cfg["upper_texture_path"])
     mat_lower = _mat("LowerClothing", cfg["lower_rgb"], 0.80, cfg["lower_texture_path"])
-    mat_belt = _mat("Waistband", [225, 222, 215], 0.70)
+    mat_belt = _mat("Waistband", [228, 224, 218], 0.70)
     mat_shoe = _mat("Shoes", cfg["shoe_rgb"], 0.55)
-    mat_sole = _mat("ShoeSole", [225, 225, 225], 0.65)
+    mat_sole = _mat("ShoeSole", [230, 230, 232], 0.65)
 
     # 16-bone R15 Armature
     arm_data = bpy.data.armatures.new("R15_Armature")
@@ -85,194 +99,168 @@ def main() -> None:
     bpy.context.collection.objects.link(arm_obj)
     bpy.context.view_layer.objects.active = arm_obj
     bpy.ops.object.mode_set(mode="EDIT")
-
     bone_specs = {
         "HumanoidRootPart": ((0, 0, 1.0 * hs), (0, 0, 1.3 * hs), None),
         "LowerTorso": ((0, 0, 1.0 * hs), (0, 0, 1.25 * hs), "HumanoidRootPart"),
         "UpperTorso": ((0, 0, 1.25 * hs), (0, 0, 1.95 * hs), "LowerTorso"),
         "Head": ((0, 0, 1.95 * hs), (0, 0, 2.50 * hs), "UpperTorso"),
-        "LeftUpperArm": ((-0.54 * ws, 0, 1.85 * hs), (-0.58 * ws, 0, 1.45 * hs), "UpperTorso"),
-        "LeftLowerArm": ((-0.58 * ws, 0, 1.45 * hs), (-0.60 * ws, 0, 1.10 * hs), "LeftUpperArm"),
-        "LeftHand": ((-0.60 * ws, 0, 1.10 * hs), (-0.60 * ws, 0, 0.95 * hs), "LeftLowerArm"),
-        "RightUpperArm": ((0.54 * ws, 0, 1.85 * hs), (0.58 * ws, 0, 1.45 * hs), "UpperTorso"),
-        "RightLowerArm": ((0.58 * ws, 0, 1.45 * hs), (0.60 * ws, 0, 1.10 * hs), "RightUpperArm"),
-        "RightHand": ((0.60 * ws, 0, 1.10 * hs), (0.60 * ws, 0, 0.95 * hs), "RightLowerArm"),
-        "LeftUpperLeg": ((-0.19 * ws, 0, 1.0 * hs), (-0.19 * ws, 0, 0.55 * hs), "LowerTorso"),
-        "LeftLowerLeg": ((-0.19 * ws, 0, 0.55 * hs), (-0.19 * ws, 0, 0.14 * hs), "LeftUpperLeg"),
-        "LeftFoot": ((-0.19 * ws, 0, 0.14 * hs), (-0.19 * ws, -0.08 * ds, 0.0), "LeftLowerLeg"),
-        "RightUpperLeg": ((0.19 * ws, 0, 1.0 * hs), (0.19 * ws, 0, 0.55 * hs), "LowerTorso"),
-        "RightLowerLeg": ((0.19 * ws, 0, 0.55 * hs), (0.19 * ws, 0, 0.14 * hs), "RightUpperLeg"),
-        "RightFoot": ((0.19 * ws, 0, 0.14 * hs), (0.19 * ws, -0.08 * ds, 0.0), "RightLowerLeg"),
+        "LeftUpperArm": ((-0.46 * ws, 0, 1.85 * hs), (-0.52 * ws, 0, 1.45 * hs), "UpperTorso"),
+        "LeftLowerArm": ((-0.52 * ws, 0, 1.45 * hs), (-0.56 * ws, 0, 1.12 * hs), "LeftUpperArm"),
+        "LeftHand": ((-0.56 * ws, 0, 1.12 * hs), (-0.56 * ws, 0, 0.96 * hs), "LeftLowerArm"),
+        "RightUpperArm": ((0.46 * ws, 0, 1.85 * hs), (0.52 * ws, 0, 1.45 * hs), "UpperTorso"),
+        "RightLowerArm": ((0.52 * ws, 0, 1.45 * hs), (0.56 * ws, 0, 1.12 * hs), "RightUpperArm"),
+        "RightHand": ((0.56 * ws, 0, 1.12 * hs), (0.56 * ws, 0, 0.96 * hs), "RightLowerArm"),
+        "LeftUpperLeg": ((-0.18 * ws, 0, 1.0 * hs), (-0.18 * ws, 0, 0.55 * hs), "LowerTorso"),
+        "LeftLowerLeg": ((-0.18 * ws, 0, 0.55 * hs), (-0.18 * ws, 0, 0.14 * hs), "LeftUpperLeg"),
+        "LeftFoot": ((-0.18 * ws, 0, 0.14 * hs), (-0.18 * ws, -0.08 * ds, 0.0), "LeftLowerLeg"),
+        "RightUpperLeg": ((0.18 * ws, 0, 1.0 * hs), (0.18 * ws, 0, 0.55 * hs), "LowerTorso"),
+        "RightLowerLeg": ((0.18 * ws, 0, 0.55 * hs), (0.18 * ws, 0, 0.14 * hs), "RightUpperLeg"),
+        "RightFoot": ((0.18 * ws, 0, 0.14 * hs), (0.18 * ws, -0.08 * ds, 0.0), "RightLowerLeg"),
     }
     ebones = {}
-    for bname, (head, tail, parent) in bone_specs.items():
-        b = arm_data.edit_bones.new(bname)
-        b.head = Vector(head)
-        b.tail = Vector(tail)
-        if parent:
-            b.parent = ebones[parent]
-        ebones[bname] = b
+    for bn, (h_pt, t_pt, par) in bone_specs.items():
+        b = arm_data.edit_bones.new(bn)
+        b.head = Vector(h_pt)
+        b.tail = Vector(t_pt)
+        if par:
+            b.parent = ebones[par]
+        ebones[bn] = b
     bpy.ops.object.mode_set(mode="OBJECT")
 
-    # Sculpted Head + Neck + Nose hint (no cube!)
-    bpy.ops.mesh.primitive_uv_sphere_add(segments=24, ring_count=16, radius=0.25 * hds, location=(0, 0, 2.24 * hs))
+    # Sculpted Head + Neck (NO fabricated facial features)
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=28, ring_count=18, radius=0.23 * hds, location=(0, 0, 2.24 * hs))
     head = bpy.context.active_object
-    head.name = "Head"
-    head.scale = (0.92, 0.98, 1.12)
+    head.scale = (0.90, 0.96, 1.12)
     bpy.ops.object.transform_apply(scale=True)
-    _smooth_obj(head)
+    _smooth_and_subsurf(head, 1)
     head.data.materials.append(mat_skin)
-    _skin_to_bone(head, arm_obj, "Head")
+    _skin(head, arm_obj, "Head")
 
-    bpy.ops.mesh.primitive_cylinder_add(vertices=16, radius=0.11 * ws, depth=0.18 * hs, location=(0, 0, 1.98 * hs))
-    neck = bpy.context.active_object
-    neck.name = "Neck"
-    _smooth_obj(neck)
-    neck.data.materials.append(mat_skin)
-    _skin_to_bone(neck, arm_obj, "Head")
+    _organic_limb("Neck", (0, 0, 1.98 * hs), 0.10 * ws, 0.115 * ws, 0.18 * hs, 0.0, mat_skin, arm_obj, "Head")
 
-    # Volumetric Shoulder-Length Bob Hair (framing face without covering front)
-    bpy.ops.mesh.primitive_uv_sphere_add(segments=24, ring_count=16, radius=0.265 * hds, location=(0, 0.05 * ds, 2.29 * hs))
-    hair_top = bpy.context.active_object
-    hair_top.name = "HairCrown"
-    hair_top.scale = (1.02, 1.02, 1.04)
+    # Layered Natural-Volume Bob Hair (Crown + Left/Right Side Locks + Tapered Back Shell)
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=28, ring_count=16, radius=0.25 * hds, location=(0, 0.03 * ds, 2.29 * hs))
+    hc = bpy.context.active_object
+    hc.name = "HairCrown"
+    hc.scale = (1.04, 1.05, 0.98)
     bpy.ops.object.transform_apply(scale=True)
-    for v in hair_top.data.vertices:
-        if v.co.y < -0.02 * hds and v.co.z < 0.14 * hds:
-            v.co.y = -0.01 * hds
-    _smooth_obj(hair_top)
-    hair_top.data.materials.append(mat_hair)
-    _skin_to_bone(hair_top, arm_obj, "Head")
-
-    bpy.ops.mesh.primitive_cylinder_add(vertices=24, radius=0.26 * hds, depth=0.38 * hs, location=(0, 0.06 * ds, 2.08 * hs))
-    hair_bob = bpy.context.active_object
-    hair_bob.name = "HairBob"
-    for v in hair_bob.data.vertices:
-        if v.co.y < -0.06 * hds:
+    for v in hc.data.vertices:
+        if v.co.y < -0.04 * hds and v.co.z < 0.10 * hds:
             v.co.y = -0.02 * hds
-        if v.co.z < 0:
-            v.co.x *= 1.12
-            v.co.y *= 1.08
-    _smooth_obj(hair_bob)
-    hair_bob.data.materials.append(mat_hair)
-    _skin_to_bone(hair_bob, arm_obj, "Head")
+    _smooth_and_subsurf(hc, 1)
+    hc.data.materials.append(mat_hair)
+    _skin(hc, arm_obj, "Head")
 
-    # Sculpted Upper Torso (beveled & tapered) + Waistband
-    bpy.ops.mesh.primitive_cylinder_add(vertices=20, radius=0.38 * ws, depth=0.66 * hs, location=(0, 0, 1.60 * hs))
+    for side, sx in (("Left", -1.0), ("Right", 1.0)):
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=18, ring_count=12, radius=0.14 * hds, location=(sx * 0.19 * hds, 0.04 * ds, 2.13 * hs))
+        lock = bpy.context.active_object
+        lock.name = f"Hair{side}Lock"
+        lock.scale = (0.65, 1.10, 1.65)
+        lock.rotation_euler = (math.radians(8), math.radians(sx * -10), 0)
+        _smooth_and_subsurf(lock, 1)
+        lock.data.materials.append(mat_hair)
+        _skin(lock, arm_obj, "Head")
+
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=24, ring_count=14, radius=0.22 * hds, location=(0, 0.11 * ds, 2.09 * hs))
+    hb = bpy.context.active_object
+    hb.name = "HairBackBob"
+    hb.scale = (1.05, 0.72, 1.35)
+    _smooth_and_subsurf(hb, 1)
+    hb.data.materials.append(mat_hair)
+    _skin(hb, arm_obj, "Head")
+
+    # Organic Tapered Torso with Sloped Shoulders & Contoured Waist
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=28, ring_count=18, radius=0.38 * ws, location=(0, 0, 1.60 * hs))
     ut = bpy.context.active_object
     ut.name = "UpperTorso"
-    ut.scale = (1.05, 0.62 * ds / max(0.5, ws), 1.0)
+    ut.scale = (1.05, 0.62 * ds / max(0.5, ws), 0.96 * hs / max(0.5, ws))
     bpy.ops.object.transform_apply(scale=True)
     for v in ut.data.vertices:
-        if v.co.z < 0:
-            v.co.x *= 0.84
+        if v.co.z < -0.05:
+            v.co.x *= 0.85
             v.co.y *= 0.88
-    _smooth_obj(ut)
+    _smooth_and_subsurf(ut, 1)
     ut.data.materials.append(mat_upper)
-    _uv_cylinder_project(ut)
-    _skin_to_bone(ut, arm_obj, "UpperTorso")
+    _uv_cyl(ut)
+    _skin(ut, arm_obj, "UpperTorso")
 
-    bpy.ops.mesh.primitive_cylinder_add(vertices=20, radius=0.33 * ws, depth=0.07 * hs, location=(0, 0, 1.25 * hs))
+    # White Waistband
+    bpy.ops.mesh.primitive_torus_add(major_radius=0.28 * ws, minor_radius=0.032 * hs, location=(0, 0, 1.24 * hs))
     belt = bpy.context.active_object
-    belt.name = "Waistband"
-    belt.scale = (1.02, 0.60, 1.0)
-    bpy.ops.object.transform_apply(scale=True)
-    _smooth_obj(belt)
+    belt.scale = (1.05, 0.72, 1.0)
+    _smooth_and_subsurf(belt, 1)
     belt.data.materials.append(mat_belt)
-    _skin_to_bone(belt, arm_obj, "LowerTorso")
+    _skin(belt, arm_obj, "LowerTorso")
 
-    # Flared Pleated Skirt (LowerTorso + upper legs silhouette)
-    bpy.ops.mesh.primitive_cone_add(vertices=32, radius1=0.49 * ws, radius2=0.33 * ws, depth=0.58 * hs, location=(0, 0, 0.96 * hs))
+    # Flared Pleated Skirt with Vertical Cylindrical UVs
+    bpy.ops.mesh.primitive_cone_add(vertices=36, radius1=0.47 * ws, radius2=0.30 * ws, depth=0.58 * hs, location=(0, 0, 0.95 * hs))
     skirt = bpy.context.active_object
     skirt.name = "LowerTorso_Skirt"
-    skirt.scale = (1.0, 0.72, 1.0)
+    skirt.scale = (1.0, 0.74, 1.0)
     bpy.ops.object.transform_apply(scale=True)
-    # Subtle vertical pleat ripples on bottom rim
     for v in skirt.data.vertices:
         if v.co.z < 0:
             ang = math.atan2(v.co.y, v.co.x)
-            ripple = 1.0 + 0.05 * math.sin(ang * 14.0)
-            v.co.x *= ripple
-            v.co.y *= ripple
-    _smooth_obj(skirt)
+            rip = 1.0 + 0.055 * math.sin(ang * 16.0)
+            v.co.x *= rip
+            v.co.y *= rip
+    _smooth_and_subsurf(skirt, 1)
     skirt.data.materials.append(mat_lower)
-    _uv_cylinder_project(skirt)
-    _skin_to_bone(skirt, arm_obj, "LowerTorso")
+    _uv_cyl(skirt)
+    _skin(skirt, arm_obj, "LowerTorso")
 
-    # Long-Sleeve Tapered Arms + Hands
+    # Organic Tapered Sleeves + Rounded Shoulders + Hands
     for side, sx in (("Left", -1.0), ("Right", 1.0)):
-        bpy.ops.mesh.primitive_cylinder_add(vertices=16, radius=0.125 * ws, depth=0.38 * hs, location=(sx * 0.50 * ws, 0, 1.66 * hs))
-        ua = bpy.context.active_object
-        ua.name = f"{side}UpperArm"
-        ua.rotation_euler = (0, math.radians(sx * -8.0), 0)
-        _smooth_obj(ua)
-        ua.data.materials.append(mat_upper)
-        _uv_cylinder_project(ua)
-        _skin_to_bone(ua, arm_obj, f"{side}UpperArm")
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=16, ring_count=12, radius=0.13 * ws, location=(sx * 0.42 * ws, 0, 1.82 * hs))
+        sh = bpy.context.active_object
+        _smooth_and_subsurf(sh, 1)
+        sh.data.materials.append(mat_upper)
+        _uv_cyl(sh)
+        _skin(sh, arm_obj, f"{side}UpperArm")
 
-        bpy.ops.mesh.primitive_cylinder_add(vertices=16, radius=0.105 * ws, depth=0.34 * hs, location=(sx * 0.55 * ws, 0, 1.32 * hs))
-        la = bpy.context.active_object
-        la.name = f"{side}LowerArm"
-        la.rotation_euler = (0, math.radians(sx * -4.0), 0)
-        _smooth_obj(la)
-        la.data.materials.append(mat_upper)
-        _uv_cylinder_project(la)
-        _skin_to_bone(la, arm_obj, f"{side}LowerArm")
+        _organic_limb(f"{side}UpperArm", (sx * 0.47 * ws, 0, 1.64 * hs), 0.125 * ws, 0.105 * ws, 0.36 * hs, sx * -10.0, mat_upper, arm_obj, f"{side}UpperArm")
+        _organic_limb(f"{side}LowerArm", (sx * 0.52 * ws, 0, 1.31 * hs), 0.102 * ws, 0.085 * ws, 0.34 * hs, sx * -4.0, mat_upper, arm_obj, f"{side}LowerArm")
 
-        bpy.ops.mesh.primitive_uv_sphere_add(segments=12, ring_count=8, radius=0.095 * ws, location=(sx * 0.56 * ws, 0, 1.10 * hs))
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=14, ring_count=10, radius=0.085 * ws, location=(sx * 0.54 * ws, 0, 1.10 * hs))
         hd = bpy.context.active_object
-        hd.name = f"{side}Hand"
-        hd.scale = (0.85, 0.75, 1.2)
-        _smooth_obj(hd)
+        hd.scale = (0.85, 0.72, 1.25)
+        _smooth_and_subsurf(hd, 1)
         hd.data.materials.append(mat_skin)
-        _skin_to_bone(hd, arm_obj, f"{side}Hand")
+        _skin(hd, arm_obj, f"{side}Hand")
 
-    # Bare Lower Legs + Sneakers with White Soles
+    # Contoured Bare Calves + Rounded Sneakers with White Soles
     for side, sx in (("Left", -1.0), ("Right", 1.0)):
-        bpy.ops.mesh.primitive_cylinder_add(vertices=16, radius=0.115 * ws, depth=0.56 * hs, location=(sx * 0.18 * ws, 0, 0.44 * hs))
-        ll = bpy.context.active_object
-        ll.name = f"{side}LowerLeg"
-        _smooth_obj(ll)
-        ll.data.materials.append(mat_skin)
-        _skin_to_bone(ll, arm_obj, f"{side}LowerLeg")
+        _organic_limb(f"{side}LowerLeg", (sx * 0.17 * ws, 0, 0.44 * hs), 0.115 * ws, 0.088 * ws, 0.56 * hs, 0.0, mat_skin, arm_obj, f"{side}LowerLeg")
 
-        bpy.ops.mesh.primitive_cube_add(size=1.0, location=(sx * 0.18 * ws, -0.05 * ds, 0.10 * hs))
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=16, ring_count=12, radius=0.14 * ws, location=(sx * 0.17 * ws, -0.05 * ds, 0.10 * hs))
         ft = bpy.context.active_object
-        ft.name = f"{side}Foot"
-        ft.scale = (0.24 * ws, 0.38 * ds, 0.12 * hs)
-        bpy.ops.object.transform_apply(scale=True)
-        mod = ft.modifiers.new("Bevel", "BEVEL")
-        mod.width = 0.03
-        mod.segments = 2
-        bpy.ops.object.modifier_apply(modifier="Bevel")
-        _smooth_obj(ft)
+        ft.scale = (0.82, 1.45, 0.52)
+        _smooth_and_subsurf(ft, 1)
         ft.data.materials.append(mat_shoe)
-        _skin_to_bone(ft, arm_obj, f"{side}Foot")
+        _skin(ft, arm_obj, f"{side}Foot")
 
-        bpy.ops.mesh.primitive_cube_add(size=1.0, location=(sx * 0.18 * ws, -0.05 * ds, 0.025 * hs))
+        bpy.ops.mesh.primitive_cylinder_add(vertices=20, radius=0.125 * ws, depth=0.045 * hs, location=(sx * 0.17 * ws, -0.05 * ds, 0.025 * hs))
         sl = bpy.context.active_object
-        sl.name = f"{side}Sole"
-        sl.scale = (0.25 * ws, 0.39 * ds, 0.045 * hs)
-        bpy.ops.object.transform_apply(scale=True)
+        sl.scale = (0.95, 1.55, 1.0)
+        _smooth_and_subsurf(sl, 0)
         sl.data.materials.append(mat_sole)
-        _skin_to_bone(sl, arm_obj, f"{side}Foot")
+        _skin(sl, arm_obj, f"{side}Foot")
 
-    # Export GLB & FBX
     bpy.ops.export_scene.gltf(filepath=cfg["glb_path"], export_format="GLB")
     bpy.ops.export_scene.fbx(filepath=cfg["fbx_path"], use_selection=False, add_leaf_bones=False)
 
-    # EEVEE Studio 3-Point Lighting + Front, Side, Three-Quarter Renders
+    # EEVEE Lighting + Matching Rear-3/4, Side, and Front Renders
     scene = bpy.context.scene
     scene.render.engine = "BLENDER_EEVEE"
     for loc, eng, col in (
-        ((2.8, -3.5, 3.2), 180.0, (1.0, 0.95, 0.88)),
-        ((-3.0, -2.5, 2.2), 90.0, (0.85, 0.92, 1.0)),
-        ((0.0, 3.5, 3.0), 110.0, (1.0, 1.0, 1.0)),
+        ((2.5, 3.5, 3.5), 220.0, (1.0, 0.94, 0.86)),   # Rear key light matching overhead indoor room
+        ((-2.8, -3.0, 2.8), 160.0, (1.0, 0.96, 0.90)), # Front fill
+        ((3.5, 0.0, 2.5), 110.0, (0.88, 0.94, 1.0)),   # Cool side rim
     ):
         ld = bpy.data.lights.new("CharLight", type="POINT")
         ld.energy = eng
         ld.color = col
-        ld.shadow_soft_size = 0.6
+        ld.shadow_soft_size = 0.7
         lo = bpy.data.objects.new("CharLight", ld)
         lo.location = loc
         bpy.context.collection.objects.link(lo)
@@ -285,16 +273,16 @@ def main() -> None:
     scene.world.color = (0.04, 0.06, 0.11)
 
     cam_data = bpy.data.cameras.new("CharCam")
-    cam_data.lens = 50.0
+    cam_data.lens = 45.0
     cam_obj = bpy.data.objects.new("CharCam", cam_data)
     bpy.context.collection.objects.link(cam_obj)
     scene.camera = cam_obj
 
-    target = Vector((0.0, 0.0, 1.32 * hs))
+    target = Vector((0.0, 0.0, 1.25 * hs))
     views = [
-        ("render_front", Vector((0.0, -4.3, 1.40 * hs))),
-        ("render_side", Vector((4.3, 0.0, 1.40 * hs))),
-        ("render_3q", Vector((2.9, -3.2, 1.65 * hs))),
+        ("render_rear_3q", Vector((2.1, 3.4, 2.85 * hs))),  # Elevated rear-3/4 matching video camera!
+        ("render_side", Vector((4.2, 0.3, 2.35 * hs))),     # Elevated side matching frame_216!
+        ("render_front", Vector((0.0, -4.3, 1.45 * hs))),
     ]
     for key, loc in views:
         cam_obj.location = loc

@@ -1,0 +1,6 @@
+{
+  "env_glb": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\projects\\victorian_parlor_env\\victorian_parlor.glb",
+  "char_glb": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\anime_character_proto\\gojo_casual_r15.glb",
+  "render_main": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\combined_parlor_scene\\combined_scene_perspective.png",
+  "render_closeup": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\combined_parlor_scene\\combined_scene_closeup.png"
+}
