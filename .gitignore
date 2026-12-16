@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Runtime project outputs, weights & large 3D/video assets
+projects/
+models/
+*.pt
+*.mp4
+*.mov
+*.glb
+*.fbx
+
+# Node
+node_modules/
+dist/
+
+# OS
+Thumbs.db
+.DS_Store
