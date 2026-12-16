@@ -1,0 +1,1753 @@
+<?xml version='1.0' encoding='utf-8'?>
+<roblox version="4">
+  <External>null</External>
+  <External>nil</External>
+  <Item class="Model" referent="RBX_MODEL">
+    <Properties>
+      <string name="Name">Unresolved001_Roblox</string>
+      <Ref name="PrimaryPart">RBX_HumanoidRootPart</Ref>
+    </Properties>
+    <Item class="Part" referent="RBX_HumanoidRootPart">
+      <Properties>
+        <string name="Name">HumanoidRootPart</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">false</bool>
+        <float name="Transparency">1.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.6392</R>
+          <G>0.6353</G>
+          <B>0.6471</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>1.7200</X>
+          <Y>1.9800</Y>
+          <Z>0.8200</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0.0000</X>
+          <Y>3.5640</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX_LowerTorso">
+      <Properties>
+        <string name="Name">LowerTorso</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <float name="Transparency">0.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.2706</R>
+          <G>0.2667</G>
+          <B>0.3843</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>1.7200</X>
+          <Y>0.3960</Y>
+          <Z>0.8200</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0.0000</X>
+          <Y>2.7720</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="Motor6D" referent="RBX_J_0">
+        <Properties>
+          <string name="Name">Root</string>
+          <Ref name="Part0">RBX_HumanoidRootPart</Ref>
+          <Ref name="Part1">RBX_LowerTorso</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.1980</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.0000</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_UpperTorso">
+      <Properties>
+        <string name="Name">UpperTorso</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <float name="Transparency">0.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.2706</R>
+          <G>0.2667</G>
+          <B>0.3843</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>1.7200</X>
+          <Y>1.5840</Y>
+          <Z>0.8200</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0.0000</X>
+          <Y>3.7620</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="Motor6D" referent="RBX_J_1">
+        <Properties>
+          <string name="Name">Waist</string>
+          <Ref name="Part0">RBX_LowerTorso</Ref>
+          <Ref name="Part1">RBX_UpperTorso</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>0.1980</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>-0.7920</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_Head">
+      <Properties>
+        <string name="Name">Head</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <float name="Transparency">0.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.3333</R>
+          <G>0.1922</G>
+          <B>0.1686</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>1.1520</X>
+          <Y>1.1520</Y>
+          <Z>1.1520</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0.0000</X>
+          <Y>5.1300</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="SpecialMesh" referent="RBX_HeadMesh">
+        <Properties>
+          <string name="Name">Mesh</string>
+          <token name="MeshType">0</token>
+          <Vector3 name="Scale">
+            <X>1.2500</X>
+            <Y>1.2500</Y>
+            <Z>1.2500</Z>
+          </Vector3>
+        </Properties>
+      </Item>
+      <Item class="Motor6D" referent="RBX_J_2">
+        <Properties>
+          <string name="Name">Neck</string>
+          <Ref name="Part0">RBX_UpperTorso</Ref>
+          <Ref name="Part1">RBX_Head</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>0.7920</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>-0.5940</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_LeftUpperArm">
+      <Properties>
+        <string name="Name">LeftUpperArm</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <float name="Transparency">0.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.2706</R>
+          <G>0.2667</G>
+          <B>0.3843</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>0.8600</X>
+          <Y>1.1880</Y>
+          <Z>0.8200</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>-1.2900</X>
+          <Y>3.9600</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="Motor6D" referent="RBX_J_3">
+        <Properties>
+          <string name="Name">LeftShoulder</string>
+          <Ref name="Part0">RBX_UpperTorso</Ref>
+          <Ref name="Part1">RBX_LeftUpperArm</Ref>
+          <CoordinateFrame name="C0">
+            <X>-1.2900</X>
+            <Y>0.3960</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.3960</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_LeftLowerArm">
+      <Properties>
+        <string name="Name">LeftLowerArm</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <float name="Transparency">0.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.2706</R>
+          <G>0.2667</G>
+          <B>0.3843</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>0.8600</X>
+          <Y>0.9900</Y>
+          <Z>0.8200</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>-1.2900</X>
+          <Y>2.8710</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="Motor6D" referent="RBX_J_4">
+        <Properties>
+          <string name="Name">LeftElbow</string>
+          <Ref name="Part0">RBX_LeftUpperArm</Ref>
+          <Ref name="Part1">RBX_LeftLowerArm</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.5940</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.4950</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_LeftHand">
+      <Properties>
+        <string name="Name">LeftHand</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <float name="Transparency">0.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.3333</R>
+          <G>0.1922</G>
+          <B>0.1686</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>0.8600</X>
+          <Y>0.2970</Y>
+          <Z>0.8200</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>-1.2900</X>
+          <Y>2.2275</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="Motor6D" referent="RBX_J_5">
+        <Properties>
+          <string name="Name">LeftWrist</string>
+          <Ref name="Part0">RBX_LeftLowerArm</Ref>
+          <Ref name="Part1">RBX_LeftHand</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.4950</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.1485</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_RightUpperArm">
+      <Properties>
+        <string name="Name">RightUpperArm</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <float name="Transparency">0.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.2706</R>
+          <G>0.2667</G>
+          <B>0.3843</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>0.8600</X>
+          <Y>1.1880</Y>
+          <Z>0.8200</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>1.2900</X>
+          <Y>3.9600</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="Motor6D" referent="RBX_J_6">
+        <Properties>
+          <string name="Name">RightShoulder</string>
+          <Ref name="Part0">RBX_UpperTorso</Ref>
+          <Ref name="Part1">RBX_RightUpperArm</Ref>
+          <CoordinateFrame name="C0">
+            <X>1.2900</X>
+            <Y>0.3960</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.3960</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_RightLowerArm">
+      <Properties>
+        <string name="Name">RightLowerArm</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <float name="Transparency">0.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.2706</R>
+          <G>0.2667</G>
+          <B>0.3843</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>0.8600</X>
+          <Y>0.9900</Y>
+          <Z>0.8200</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>1.2900</X>
+          <Y>2.8710</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="Motor6D" referent="RBX_J_7">
+        <Properties>
+          <string name="Name">RightElbow</string>
+          <Ref name="Part0">RBX_RightUpperArm</Ref>
+          <Ref name="Part1">RBX_RightLowerArm</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.5940</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.4950</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_RightHand">
+      <Properties>
+        <string name="Name">RightHand</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <float name="Transparency">0.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.3333</R>
+          <G>0.1922</G>
+          <B>0.1686</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>0.8600</X>
+          <Y>0.2970</Y>
+          <Z>0.8200</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>1.2900</X>
+          <Y>2.2275</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="Motor6D" referent="RBX_J_8">
+        <Properties>
+          <string name="Name">RightWrist</string>
+          <Ref name="Part0">RBX_RightLowerArm</Ref>
+          <Ref name="Part1">RBX_RightHand</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.4950</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.1485</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_LeftUpperLeg">
+      <Properties>
+        <string name="Name">LeftUpperLeg</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <float name="Transparency">0.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.3333</R>
+          <G>0.1922</G>
+          <B>0.1686</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>0.8600</X>
+          <Y>1.1880</Y>
+          <Z>0.8200</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>-0.4300</X>
+          <Y>1.9800</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="Motor6D" referent="RBX_J_9">
+        <Properties>
+          <string name="Name">LeftHip</string>
+          <Ref name="Part0">RBX_LowerTorso</Ref>
+          <Ref name="Part1">RBX_LeftUpperLeg</Ref>
+          <CoordinateFrame name="C0">
+            <X>-0.4300</X>
+            <Y>-0.1980</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.5940</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_LeftLowerLeg">
+      <Properties>
+        <string name="Name">LeftLowerLeg</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <float name="Transparency">0.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.3333</R>
+          <G>0.1922</G>
+          <B>0.1686</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>0.8600</X>
+          <Y>1.0890</Y>
+          <Z>0.8200</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>-0.4300</X>
+          <Y>0.8415</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="Motor6D" referent="RBX_J_10">
+        <Properties>
+          <string name="Name">LeftKnee</string>
+          <Ref name="Part0">RBX_LeftUpperLeg</Ref>
+          <Ref name="Part1">RBX_LeftLowerLeg</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.5940</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.5445</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_LeftFoot">
+      <Properties>
+        <string name="Name">LeftFoot</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <float name="Transparency">0.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.3216</R>
+          <G>0.1804</G>
+          <B>0.1765</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>0.8600</X>
+          <Y>0.2970</Y>
+          <Z>0.8200</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>-0.4300</X>
+          <Y>0.1485</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="Motor6D" referent="RBX_J_11">
+        <Properties>
+          <string name="Name">LeftAnkle</string>
+          <Ref name="Part0">RBX_LeftLowerLeg</Ref>
+          <Ref name="Part1">RBX_LeftFoot</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.5445</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.1485</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_RightUpperLeg">
+      <Properties>
+        <string name="Name">RightUpperLeg</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <float name="Transparency">0.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.3333</R>
+          <G>0.1922</G>
+          <B>0.1686</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>0.8600</X>
+          <Y>1.1880</Y>
+          <Z>0.8200</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0.4300</X>
+          <Y>1.9800</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="Motor6D" referent="RBX_J_12">
+        <Properties>
+          <string name="Name">RightHip</string>
+          <Ref name="Part0">RBX_LowerTorso</Ref>
+          <Ref name="Part1">RBX_RightUpperLeg</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.4300</X>
+            <Y>-0.1980</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.5940</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_RightLowerLeg">
+      <Properties>
+        <string name="Name">RightLowerLeg</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <float name="Transparency">0.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.3333</R>
+          <G>0.1922</G>
+          <B>0.1686</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>0.8600</X>
+          <Y>1.0890</Y>
+          <Z>0.8200</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0.4300</X>
+          <Y>0.8415</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="Motor6D" referent="RBX_J_13">
+        <Properties>
+          <string name="Name">RightKnee</string>
+          <Ref name="Part0">RBX_RightUpperLeg</Ref>
+          <Ref name="Part1">RBX_RightLowerLeg</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.5940</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.5445</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX_RightFoot">
+      <Properties>
+        <string name="Name">RightFoot</string>
+        <bool name="Anchored">false</bool>
+        <bool name="CanCollide">true</bool>
+        <float name="Transparency">0.00</float>
+        <token name="Material">256</token>
+        <token name="TopSurface">0</token>
+        <token name="BottomSurface">0</token>
+        <Color3 name="Color3uint8">
+          <R>0.3216</R>
+          <G>0.1804</G>
+          <B>0.1765</B>
+        </Color3>
+        <Vector3 name="size">
+          <X>0.8600</X>
+          <Y>0.2970</Y>
+          <Z>0.8200</Z>
+        </Vector3>
+        <CoordinateFrame name="CFrame">
+          <X>0.4300</X>
+          <Y>0.1485</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+      </Properties>
+      <Item class="Motor6D" referent="RBX_J_14">
+        <Properties>
+          <string name="Name">RightAnkle</string>
+          <Ref name="Part0">RBX_RightLowerLeg</Ref>
+          <Ref name="Part1">RBX_RightFoot</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.5445</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.1485</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Humanoid" referent="RBX_Humanoid">
+      <Properties>
+        <string name="Name">Humanoid</string>
+        <token name="RigType">1</token>
+      </Properties>
+    </Item>
+    <Item class="Accessory" referent="RBX_HairAcc">
+      <Properties>
+        <string name="Name">ShoulderBobHair</string>
+      </Properties>
+      <Item class="Part" referent="RBX_HairP_0">
+        <Properties>
+          <string name="Name">Handle</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.1843</R>
+            <G>0.1608</G>
+            <B>0.2353</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>1.1904</X>
+            <Y>0.4224</Y>
+            <Z>1.1904</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.0000</X>
+            <Y>5.5524</Y>
+            <Z>0.0384</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_HairW_0">
+          <Properties>
+            <string name="Name">HairWeld_0</string>
+            <Ref name="Part0">RBX_HairP_0</Ref>
+            <Ref name="Part1">RBX_Head</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_HairP_1">
+        <Properties>
+          <string name="Name">HairBack</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.1843</R>
+            <G>0.1608</G>
+            <B>0.2353</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>1.2480</X>
+            <Y>1.3248</Y>
+            <Z>0.4032</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.0000</X>
+            <Y>4.9956</Y>
+            <Z>0.4608</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_HairW_1">
+          <Properties>
+            <string name="Name">HairWeld_1</string>
+            <Ref name="Part0">RBX_HairP_1</Ref>
+            <Ref name="Part1">RBX_Head</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_HairP_2">
+        <Properties>
+          <string name="Name">HairSideL</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.1843</R>
+            <G>0.1608</G>
+            <B>0.2353</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.2688</X>
+            <Y>1.2096</Y>
+            <Z>0.7488</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>-0.5568</X>
+            <Y>5.0340</Y>
+            <Z>0.0768</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_HairW_2">
+          <Properties>
+            <string name="Name">HairWeld_2</string>
+            <Ref name="Part0">RBX_HairP_2</Ref>
+            <Ref name="Part1">RBX_Head</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_HairP_3">
+        <Properties>
+          <string name="Name">HairSideR</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.1843</R>
+            <G>0.1608</G>
+            <B>0.2353</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.2688</X>
+            <Y>1.2096</Y>
+            <Z>0.7488</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.5568</X>
+            <Y>5.0340</Y>
+            <Z>0.0768</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_HairW_3">
+          <Properties>
+            <string name="Name">HairWeld_3</string>
+            <Ref name="Part0">RBX_HairP_3</Ref>
+            <Ref name="Part1">RBX_Head</Ref>
+          </Properties>
+        </Item>
+      </Item>
+    </Item>
+    <Item class="Accessory" referent="RBX_SkirtAcc">
+      <Properties>
+        <string name="Name">StripedSkirt</string>
+      </Properties>
+      <Item class="Part" referent="RBX_Waistband">
+        <Properties>
+          <string name="Name">Handle</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.7255</R>
+            <G>0.7255</G>
+            <B>0.7255</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>1.8490</X>
+            <Y>0.1584</Y>
+            <Z>0.9430</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.0000</X>
+            <Y>2.8710</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_WaistW">
+          <Properties>
+            <string name="Name">WaistWeld</string>
+            <Ref name="Part0">RBX_Waistband</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_Skirt_F_0">
+        <Properties>
+          <string name="Name">SkirtPanel_F_0</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.3451</R>
+            <G>0.2588</G>
+            <B>0.2549</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3956</X>
+            <Y>1.5692</Y>
+            <Z>0.1476</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>-0.7568</X>
+            <Y>2.0072</Y>
+            <Z>-0.4756</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_F_0">
+          <Properties>
+            <string name="Name">SkirtWeld_F_0</string>
+            <Ref name="Part0">RBX_Skirt_F_0</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_Skirt_B_0">
+        <Properties>
+          <string name="Name">SkirtPanel_B_0</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.3451</R>
+            <G>0.2588</G>
+            <B>0.2549</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3956</X>
+            <Y>1.5692</Y>
+            <Z>0.1476</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>-0.7568</X>
+            <Y>2.0072</Y>
+            <Z>0.4756</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_B_0">
+          <Properties>
+            <string name="Name">SkirtWeld_B_0</string>
+            <Ref name="Part0">RBX_Skirt_B_0</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_Skirt_F_1">
+        <Properties>
+          <string name="Name">SkirtPanel_F_1</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.7647</R>
+            <G>0.6980</G>
+            <B>0.6745</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3956</X>
+            <Y>1.5692</Y>
+            <Z>0.1476</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>-0.3784</X>
+            <Y>2.0072</Y>
+            <Z>-0.4756</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_F_1">
+          <Properties>
+            <string name="Name">SkirtWeld_F_1</string>
+            <Ref name="Part0">RBX_Skirt_F_1</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_Skirt_B_1">
+        <Properties>
+          <string name="Name">SkirtPanel_B_1</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.7647</R>
+            <G>0.6980</G>
+            <B>0.6745</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3956</X>
+            <Y>1.5692</Y>
+            <Z>0.1476</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>-0.3784</X>
+            <Y>2.0072</Y>
+            <Z>0.4756</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_B_1">
+          <Properties>
+            <string name="Name">SkirtWeld_B_1</string>
+            <Ref name="Part0">RBX_Skirt_B_1</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_Skirt_F_2">
+        <Properties>
+          <string name="Name">SkirtPanel_F_2</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.3451</R>
+            <G>0.2588</G>
+            <B>0.2549</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3956</X>
+            <Y>1.5692</Y>
+            <Z>0.1476</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.0000</X>
+            <Y>2.0072</Y>
+            <Z>-0.4756</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_F_2">
+          <Properties>
+            <string name="Name">SkirtWeld_F_2</string>
+            <Ref name="Part0">RBX_Skirt_F_2</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_Skirt_B_2">
+        <Properties>
+          <string name="Name">SkirtPanel_B_2</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.3451</R>
+            <G>0.2588</G>
+            <B>0.2549</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3956</X>
+            <Y>1.5692</Y>
+            <Z>0.1476</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.0000</X>
+            <Y>2.0072</Y>
+            <Z>0.4756</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_B_2">
+          <Properties>
+            <string name="Name">SkirtWeld_B_2</string>
+            <Ref name="Part0">RBX_Skirt_B_2</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_Skirt_F_3">
+        <Properties>
+          <string name="Name">SkirtPanel_F_3</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.7647</R>
+            <G>0.6980</G>
+            <B>0.6745</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3956</X>
+            <Y>1.5692</Y>
+            <Z>0.1476</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.3784</X>
+            <Y>2.0072</Y>
+            <Z>-0.4756</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_F_3">
+          <Properties>
+            <string name="Name">SkirtWeld_F_3</string>
+            <Ref name="Part0">RBX_Skirt_F_3</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_Skirt_B_3">
+        <Properties>
+          <string name="Name">SkirtPanel_B_3</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.7647</R>
+            <G>0.6980</G>
+            <B>0.6745</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3956</X>
+            <Y>1.5692</Y>
+            <Z>0.1476</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.3784</X>
+            <Y>2.0072</Y>
+            <Z>0.4756</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_B_3">
+          <Properties>
+            <string name="Name">SkirtWeld_B_3</string>
+            <Ref name="Part0">RBX_Skirt_B_3</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_Skirt_F_4">
+        <Properties>
+          <string name="Name">SkirtPanel_F_4</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.3451</R>
+            <G>0.2588</G>
+            <B>0.2549</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3956</X>
+            <Y>1.5692</Y>
+            <Z>0.1476</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.7568</X>
+            <Y>2.0072</Y>
+            <Z>-0.4756</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_F_4">
+          <Properties>
+            <string name="Name">SkirtWeld_F_4</string>
+            <Ref name="Part0">RBX_Skirt_F_4</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Part" referent="RBX_Skirt_B_4">
+        <Properties>
+          <string name="Name">SkirtPanel_B_4</string>
+          <bool name="Anchored">false</bool>
+          <bool name="CanCollide">false</bool>
+          <float name="Transparency">0.00</float>
+          <token name="Material">256</token>
+          <token name="TopSurface">0</token>
+          <token name="BottomSurface">0</token>
+          <Color3 name="Color3uint8">
+            <R>0.3451</R>
+            <G>0.2588</G>
+            <B>0.2549</B>
+          </Color3>
+          <Vector3 name="size">
+            <X>0.3956</X>
+            <Y>1.5692</Y>
+            <Z>0.1476</Z>
+          </Vector3>
+          <CoordinateFrame name="CFrame">
+            <X>0.7568</X>
+            <Y>2.0072</Y>
+            <Z>0.4756</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+        <Item class="WeldConstraint" referent="RBX_SkirtW_B_4">
+          <Properties>
+            <string name="Name">SkirtWeld_B_4</string>
+            <Ref name="Part0">RBX_Skirt_B_4</Ref>
+            <Ref name="Part1">RBX_LowerTorso</Ref>
+          </Properties>
+        </Item>
+      </Item>
+    </Item>
+  </Item>
+</roblox>

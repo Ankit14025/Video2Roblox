@@ -1,0 +1,42 @@
+{
+  "character_id": "unresolved_001_authentic_roblox",
+  "upper_tex_path": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\authentic_roblox_char_proto\\output\\textures\\roblox_shirt_tex.png",
+  "skirt_tex_path": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\authentic_roblox_char_proto\\output\\textures\\roblox_skirt_tex.png",
+  "hair_rgb": [
+    47,
+    41,
+    60
+  ],
+  "skin_rgb": [
+    85,
+    49,
+    43
+  ],
+  "shoe_rgb": [
+    82,
+    46,
+    45
+  ],
+  "upper_rgb": [
+    69,
+    68,
+    98
+  ],
+  "skirt_rgb": [
+    99,
+    83,
+    88
+  ],
+  "waist_rgb": [
+    185,
+    185,
+    185
+  ],
+  "glb_path": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\authentic_roblox_char_proto\\output\\unresolved_001_roblox.glb",
+  "render_front": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\authentic_roblox_char_proto\\output\\render_front.png",
+  "render_side": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\authentic_roblox_char_proto\\output\\render_side.png",
+  "render_back": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\authentic_roblox_char_proto\\output\\render_back.png",
+  "render_rear_3q": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\authentic_roblox_char_proto\\output\\render_rear_3q.png",
+  "ref_roblox_front": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\authentic_roblox_char_proto\\output\\ref_roblox_front.png",
+  "ref_roblox_side": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\authentic_roblox_char_proto\\output\\ref_roblox_side.png"
+}
