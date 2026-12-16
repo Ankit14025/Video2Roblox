@@ -1,0 +1,14 @@
+{
+  "proportions": {
+    "BodyHeightScale": 0.967,
+    "BodyWidthScale": 0.814,
+    "BodyDepthScale": 0.75,
+    "HeadScale": 0.956,
+    "measured_shoulder_to_height": 0.2897,
+    "measured_hip_to_height": 0.3244,
+    "measured_hip_to_shoulder": 1.1198
+  },
+  "skin_observed_from_video": true,
+  "rbxmx_valid": true,
+  "comparison_path": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\character_comparison.png"
+}

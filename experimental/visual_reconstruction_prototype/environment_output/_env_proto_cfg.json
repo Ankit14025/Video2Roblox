@@ -1,0 +1,57 @@
+{
+  "source_frame": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\projects\\029f62722118\\environment\\environment_materials\\background_plate.png",
+  "image_size": [
+    768,
+    432
+  ],
+  "horizon_y_norm": 0.4774,
+  "room_dimensions_studs": [
+    24.0,
+    10.5,
+    16.0
+  ],
+  "floor_rgb": [
+    103,
+    58,
+    45
+  ],
+  "wall_rgb": [
+    150,
+    142,
+    161
+  ],
+  "door_rgb": [
+    96,
+    68,
+    57
+  ],
+  "floor_tex_path": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\environment_output\\textures\\floor_planks_video.png",
+  "wall_tex_path": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\environment_output\\textures\\wall_plaster_video.png",
+  "detected_windows": [
+    {
+      "name": "Window_1",
+      "x": 8.81,
+      "y_up": 6.36,
+      "w": 3.71,
+      "h": 5.46
+    }
+  ],
+  "mean_luminance": 108.76,
+  "camera_estimate": {
+    "lens_mm": 21.0,
+    "location_blender": [
+      1.8,
+      -11.8,
+      7.6
+    ],
+    "target_blender": [
+      -1.2,
+      5.5,
+      2.2
+    ]
+  },
+  "glb_path": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\environment_output\\env_proto.glb",
+  "fbx_path": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\environment_output\\env_proto.fbx",
+  "render_matched": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\environment_output\\env_matched_perspective.png",
+  "render_overview": "c:\\Users\\Ankit\\Desktop\\Video2Roblox\\experimental\\visual_reconstruction_prototype\\environment_output\\env_overview.png"
+}

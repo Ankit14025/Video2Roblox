@@ -1,0 +1,1214 @@
+<?xml version='1.0' encoding='utf-8'?>
+<roblox version="4">
+  <External>null</External>
+  <External>nil</External>
+  <Item class="Model" referent="RBX00000001">
+    <Properties>
+      <string name="Name">unresolved_001_proto</string>
+      <Ref name="PrimaryPart">RBX0000000A</Ref>
+    </Properties>
+    <Item class="Humanoid" referent="RBX00000002">
+      <Properties>
+        <string name="Name">Humanoid</string>
+        <token name="RigType">1</token>
+      </Properties>
+      <Item class="NumberValue" referent="RBX00000003">
+        <Properties>
+          <string name="Name">BodyHeightScale</string>
+          <double name="Value">0.9670</double>
+        </Properties>
+      </Item>
+      <Item class="NumberValue" referent="RBX00000004">
+        <Properties>
+          <string name="Name">BodyWidthScale</string>
+          <double name="Value">0.8140</double>
+        </Properties>
+      </Item>
+      <Item class="NumberValue" referent="RBX00000005">
+        <Properties>
+          <string name="Name">BodyDepthScale</string>
+          <double name="Value">0.7500</double>
+        </Properties>
+      </Item>
+      <Item class="NumberValue" referent="RBX00000006">
+        <Properties>
+          <string name="Name">HeadScale</string>
+          <double name="Value">0.9560</double>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="BodyColors" referent="RBX00000007">
+      <Properties>
+        <string name="Name">Body Colors</string>
+        <Color3 name="HeadColor3">
+          <R>0.3412</R>
+          <G>0.2118</G>
+          <B>0.1922</B>
+        </Color3>
+        <Color3 name="LeftArmColor3">
+          <R>0.3412</R>
+          <G>0.2118</G>
+          <B>0.1922</B>
+        </Color3>
+        <Color3 name="RightArmColor3">
+          <R>0.3412</R>
+          <G>0.2118</G>
+          <B>0.1922</B>
+        </Color3>
+        <Color3 name="TorsoColor3">
+          <R>0.4471</R>
+          <G>0.4118</G>
+          <B>0.4980</B>
+        </Color3>
+        <Color3 name="LeftLegColor3">
+          <R>0.3412</R>
+          <G>0.2118</G>
+          <B>0.1922</B>
+        </Color3>
+        <Color3 name="RightLegColor3">
+          <R>0.3412</R>
+          <G>0.2118</G>
+          <B>0.1922</B>
+        </Color3>
+      </Properties>
+    </Item>
+    <Item class="Shirt" referent="RBX00000008">
+      <Properties>
+        <string name="Name">Shirt</string>
+        <Content name="ShirtTemplate">shirt_template.png</Content>
+      </Properties>
+    </Item>
+    <Item class="Pants" referent="RBX00000009">
+      <Properties>
+        <string name="Name">Pants</string>
+        <Content name="PantsTemplate">pants_template.png</Content>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX0000000A">
+      <Properties>
+        <string name="Name">HumanoidRootPart</string>
+        <Color3uint8 name="Color3uint8">4288914085</Color3uint8>
+        <CoordinateFrame name="CFrame">
+          <X>0.0000</X>
+          <Y>2.9010</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+        <Vector3 name="size">
+          <X>1.6280</X>
+          <Y>1.9340</Y>
+          <Z>0.7500</Z>
+        </Vector3>
+        <float name="Transparency">1</float>
+        <bool name="CanCollide">false</bool>
+      </Properties>
+      <Item class="Attachment" referent="RBX0000001A">
+        <Properties>
+          <string name="Name">RootRigAttachment</string>
+          <CoordinateFrame name="CFrame">
+            <X>0.0000</X>
+            <Y>-0.1934</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX0000000B">
+      <Properties>
+        <string name="Name">LowerTorso</string>
+        <Color3uint8 name="Color3uint8">4282134589</Color3uint8>
+        <CoordinateFrame name="CFrame">
+          <X>0.0000</X>
+          <Y>2.7076</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+        <Vector3 name="size">
+          <X>1.6280</X>
+          <Y>0.3868</Y>
+          <Z>0.7500</Z>
+        </Vector3>
+      </Properties>
+      <Item class="Attachment" referent="RBX0000001F">
+        <Properties>
+          <string name="Name">WaistRigAttachment</string>
+          <CoordinateFrame name="CFrame">
+            <X>0.0000</X>
+            <Y>0.1934</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+      <Item class="Motor6D" referent="RBX00000020">
+        <Properties>
+          <string name="Name">Root</string>
+          <Ref name="Part0">RBX0000000A</Ref>
+          <Ref name="Part1">RBX0000000B</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.1934</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.0000</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX0000000C">
+      <Properties>
+        <string name="Name">UpperTorso</string>
+        <Color3uint8 name="Color3uint8">4285688191</Color3uint8>
+        <CoordinateFrame name="CFrame">
+          <X>0.0000</X>
+          <Y>3.6746</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+        <Vector3 name="size">
+          <X>1.6280</X>
+          <Y>1.5472</Y>
+          <Z>0.7500</Z>
+        </Vector3>
+      </Properties>
+      <Item class="Attachment" referent="RBX0000001E">
+        <Properties>
+          <string name="Name">NeckRigAttachment</string>
+          <CoordinateFrame name="CFrame">
+            <X>0.0000</X>
+            <Y>0.7736</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+      <Item class="Motor6D" referent="RBX00000021">
+        <Properties>
+          <string name="Name">Waist</string>
+          <Ref name="Part0">RBX0000000B</Ref>
+          <Ref name="Part1">RBX0000000C</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>0.1934</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>-0.7736</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX0000000D">
+      <Properties>
+        <string name="Name">Head</string>
+        <Color3uint8 name="Color3uint8">4283905585</Color3uint8>
+        <CoordinateFrame name="CFrame">
+          <X>0.0000</X>
+          <Y>5.0284</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+        <Vector3 name="size">
+          <X>0.9768</X>
+          <Y>1.1604</Y>
+          <Z>0.9000</Z>
+        </Vector3>
+      </Properties>
+      <Item class="Attachment" referent="RBX0000001B">
+        <Properties>
+          <string name="Name">HairAttachment</string>
+          <CoordinateFrame name="CFrame">
+            <X>0.0000</X>
+            <Y>0.5802</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+      <Item class="Attachment" referent="RBX0000001C">
+        <Properties>
+          <string name="Name">HatAttachment</string>
+          <CoordinateFrame name="CFrame">
+            <X>0.0000</X>
+            <Y>0.6286</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+      <Item class="Attachment" referent="RBX0000001D">
+        <Properties>
+          <string name="Name">FaceFrontAttachment</string>
+          <CoordinateFrame name="CFrame">
+            <X>0.0000</X>
+            <Y>0.0000</Y>
+            <Z>-0.4500</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+      <Item class="Motor6D" referent="RBX00000022">
+        <Properties>
+          <string name="Name">Neck</string>
+          <Ref name="Part0">RBX0000000C</Ref>
+          <Ref name="Part1">RBX0000000D</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>0.7736</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>-0.5802</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX0000000E">
+      <Properties>
+        <string name="Name">LeftUpperArm</string>
+        <Color3uint8 name="Color3uint8">4283905585</Color3uint8>
+        <CoordinateFrame name="CFrame">
+          <X>-1.2210</X>
+          <Y>3.6746</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+        <Vector3 name="size">
+          <X>0.8140</X>
+          <Y>1.1604</Y>
+          <Z>0.7500</Z>
+        </Vector3>
+      </Properties>
+      <Item class="Motor6D" referent="RBX00000023">
+        <Properties>
+          <string name="Name">LeftShoulder</string>
+          <Ref name="Part0">RBX0000000C</Ref>
+          <Ref name="Part1">RBX0000000E</Ref>
+          <CoordinateFrame name="C0">
+            <X>-1.2210</X>
+            <Y>0.3868</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.3868</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX0000000F">
+      <Properties>
+        <string name="Name">LeftLowerArm</string>
+        <Color3uint8 name="Color3uint8">4283905585</Color3uint8>
+        <CoordinateFrame name="CFrame">
+          <X>-1.2210</X>
+          <Y>2.6109</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+        <Vector3 name="size">
+          <X>0.8140</X>
+          <Y>0.9670</Y>
+          <Z>0.7500</Z>
+        </Vector3>
+      </Properties>
+      <Item class="Motor6D" referent="RBX00000024">
+        <Properties>
+          <string name="Name">LeftElbow</string>
+          <Ref name="Part0">RBX0000000E</Ref>
+          <Ref name="Part1">RBX0000000F</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.5802</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.4835</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX00000010">
+      <Properties>
+        <string name="Name">LeftHand</string>
+        <Color3uint8 name="Color3uint8">4283905585</Color3uint8>
+        <CoordinateFrame name="CFrame">
+          <X>-1.2210</X>
+          <Y>1.9823</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+        <Vector3 name="size">
+          <X>0.8140</X>
+          <Y>0.2901</Y>
+          <Z>0.7500</Z>
+        </Vector3>
+      </Properties>
+      <Item class="Motor6D" referent="RBX00000025">
+        <Properties>
+          <string name="Name">LeftWrist</string>
+          <Ref name="Part0">RBX0000000F</Ref>
+          <Ref name="Part1">RBX00000010</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.4835</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.1450</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX00000011">
+      <Properties>
+        <string name="Name">RightUpperArm</string>
+        <Color3uint8 name="Color3uint8">4283905585</Color3uint8>
+        <CoordinateFrame name="CFrame">
+          <X>1.2210</X>
+          <Y>3.6746</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+        <Vector3 name="size">
+          <X>0.8140</X>
+          <Y>1.1604</Y>
+          <Z>0.7500</Z>
+        </Vector3>
+      </Properties>
+      <Item class="Motor6D" referent="RBX00000026">
+        <Properties>
+          <string name="Name">RightShoulder</string>
+          <Ref name="Part0">RBX0000000C</Ref>
+          <Ref name="Part1">RBX00000011</Ref>
+          <CoordinateFrame name="C0">
+            <X>1.2210</X>
+            <Y>0.3868</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.3868</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX00000012">
+      <Properties>
+        <string name="Name">RightLowerArm</string>
+        <Color3uint8 name="Color3uint8">4283905585</Color3uint8>
+        <CoordinateFrame name="CFrame">
+          <X>1.2210</X>
+          <Y>2.6109</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+        <Vector3 name="size">
+          <X>0.8140</X>
+          <Y>0.9670</Y>
+          <Z>0.7500</Z>
+        </Vector3>
+      </Properties>
+      <Item class="Motor6D" referent="RBX00000027">
+        <Properties>
+          <string name="Name">RightElbow</string>
+          <Ref name="Part0">RBX00000011</Ref>
+          <Ref name="Part1">RBX00000012</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.5802</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.4835</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX00000013">
+      <Properties>
+        <string name="Name">RightHand</string>
+        <Color3uint8 name="Color3uint8">4283905585</Color3uint8>
+        <CoordinateFrame name="CFrame">
+          <X>1.2210</X>
+          <Y>1.9823</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+        <Vector3 name="size">
+          <X>0.8140</X>
+          <Y>0.2901</Y>
+          <Z>0.7500</Z>
+        </Vector3>
+      </Properties>
+      <Item class="Motor6D" referent="RBX00000028">
+        <Properties>
+          <string name="Name">RightWrist</string>
+          <Ref name="Part0">RBX00000012</Ref>
+          <Ref name="Part1">RBX00000013</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.4835</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.1450</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX00000014">
+      <Properties>
+        <string name="Name">LeftUpperLeg</string>
+        <Color3uint8 name="Color3uint8">4282134589</Color3uint8>
+        <CoordinateFrame name="CFrame">
+          <X>-0.4070</X>
+          <Y>1.9340</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+        <Vector3 name="size">
+          <X>0.8140</X>
+          <Y>1.1604</Y>
+          <Z>0.7500</Z>
+        </Vector3>
+      </Properties>
+      <Item class="Motor6D" referent="RBX00000029">
+        <Properties>
+          <string name="Name">LeftHip</string>
+          <Ref name="Part0">RBX0000000B</Ref>
+          <Ref name="Part1">RBX00000014</Ref>
+          <CoordinateFrame name="C0">
+            <X>-0.4070</X>
+            <Y>-0.1934</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.5802</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX00000015">
+      <Properties>
+        <string name="Name">LeftLowerLeg</string>
+        <Color3uint8 name="Color3uint8">4282134589</Color3uint8>
+        <CoordinateFrame name="CFrame">
+          <X>-0.4070</X>
+          <Y>0.8219</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+        <Vector3 name="size">
+          <X>0.8140</X>
+          <Y>1.0637</Y>
+          <Z>0.7500</Z>
+        </Vector3>
+      </Properties>
+      <Item class="Motor6D" referent="RBX0000002A">
+        <Properties>
+          <string name="Name">LeftKnee</string>
+          <Ref name="Part0">RBX00000014</Ref>
+          <Ref name="Part1">RBX00000015</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.5802</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.5319</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX00000016">
+      <Properties>
+        <string name="Name">LeftFoot</string>
+        <Color3uint8 name="Color3uint8">4282134589</Color3uint8>
+        <CoordinateFrame name="CFrame">
+          <X>-0.4070</X>
+          <Y>0.1450</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+        <Vector3 name="size">
+          <X>0.8140</X>
+          <Y>0.2901</Y>
+          <Z>0.7500</Z>
+        </Vector3>
+      </Properties>
+      <Item class="Motor6D" referent="RBX0000002B">
+        <Properties>
+          <string name="Name">LeftAnkle</string>
+          <Ref name="Part0">RBX00000015</Ref>
+          <Ref name="Part1">RBX00000016</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.5319</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.1450</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX00000017">
+      <Properties>
+        <string name="Name">RightUpperLeg</string>
+        <Color3uint8 name="Color3uint8">4282134589</Color3uint8>
+        <CoordinateFrame name="CFrame">
+          <X>0.4070</X>
+          <Y>1.9340</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+        <Vector3 name="size">
+          <X>0.8140</X>
+          <Y>1.1604</Y>
+          <Z>0.7500</Z>
+        </Vector3>
+      </Properties>
+      <Item class="Motor6D" referent="RBX0000002C">
+        <Properties>
+          <string name="Name">RightHip</string>
+          <Ref name="Part0">RBX0000000B</Ref>
+          <Ref name="Part1">RBX00000017</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.4070</X>
+            <Y>-0.1934</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.5802</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX00000018">
+      <Properties>
+        <string name="Name">RightLowerLeg</string>
+        <Color3uint8 name="Color3uint8">4282134589</Color3uint8>
+        <CoordinateFrame name="CFrame">
+          <X>0.4070</X>
+          <Y>0.8219</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+        <Vector3 name="size">
+          <X>0.8140</X>
+          <Y>1.0637</Y>
+          <Z>0.7500</Z>
+        </Vector3>
+      </Properties>
+      <Item class="Motor6D" referent="RBX0000002D">
+        <Properties>
+          <string name="Name">RightKnee</string>
+          <Ref name="Part0">RBX00000017</Ref>
+          <Ref name="Part1">RBX00000018</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.5802</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.5319</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Part" referent="RBX00000019">
+      <Properties>
+        <string name="Name">RightFoot</string>
+        <Color3uint8 name="Color3uint8">4282134589</Color3uint8>
+        <CoordinateFrame name="CFrame">
+          <X>0.4070</X>
+          <Y>0.1450</Y>
+          <Z>0.0000</Z>
+          <R00>1.0000</R00>
+          <R01>0.0000</R01>
+          <R02>0.0000</R02>
+          <R10>0.0000</R10>
+          <R11>1.0000</R11>
+          <R12>0.0000</R12>
+          <R20>0.0000</R20>
+          <R21>0.0000</R21>
+          <R22>1.0000</R22>
+        </CoordinateFrame>
+        <Vector3 name="size">
+          <X>0.8140</X>
+          <Y>0.2901</Y>
+          <Z>0.7500</Z>
+        </Vector3>
+      </Properties>
+      <Item class="Motor6D" referent="RBX0000002E">
+        <Properties>
+          <string name="Name">RightAnkle</string>
+          <Ref name="Part0">RBX00000018</Ref>
+          <Ref name="Part1">RBX00000019</Ref>
+          <CoordinateFrame name="C0">
+            <X>0.0000</X>
+            <Y>-0.5319</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <CoordinateFrame name="C1">
+            <X>0.0000</X>
+            <Y>0.1450</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Accessory" referent="RBX0000002F">
+      <Properties>
+        <string name="Name">HairAccessory</string>
+      </Properties>
+      <Item class="Part" referent="RBX00000030">
+        <Properties>
+          <string name="Name">Handle</string>
+          <Color3uint8 name="Color3uint8">4281938244</Color3uint8>
+          <bool name="CanCollide">false</bool>
+          <CoordinateFrame name="CFrame">
+            <X>0.0000</X>
+            <Y>5.3668</Y>
+            <Z>0.0000</Z>
+            <R00>1.0000</R00>
+            <R01>0.0000</R01>
+            <R02>0.0000</R02>
+            <R10>0.0000</R10>
+            <R11>1.0000</R11>
+            <R12>0.0000</R12>
+            <R20>0.0000</R20>
+            <R21>0.0000</R21>
+            <R22>1.0000</R22>
+          </CoordinateFrame>
+          <Vector3 name="size">
+            <X>1.0989</X>
+            <Y>0.7252</Y>
+            <Z>1.0125</Z>
+          </Vector3>
+        </Properties>
+        <Item class="Attachment" referent="RBX00000031">
+          <Properties>
+            <string name="Name">HairAttachment</string>
+            <CoordinateFrame name="CFrame">
+              <X>0.0000</X>
+              <Y>-0.3384</Y>
+              <Z>0.0000</Z>
+              <R00>1.0000</R00>
+              <R01>0.0000</R01>
+              <R02>0.0000</R02>
+              <R10>0.0000</R10>
+              <R11>1.0000</R11>
+              <R12>0.0000</R12>
+              <R20>0.0000</R20>
+              <R21>0.0000</R21>
+              <R22>1.0000</R22>
+            </CoordinateFrame>
+          </Properties>
+        </Item>
+        <Item class="Weld" referent="RBX00000032">
+          <Properties>
+            <string name="Name">AccessoryWeld</string>
+            <Ref name="Part0">RBX00000030</Ref>
+            <Ref name="Part1">RBX0000000D</Ref>
+            <CoordinateFrame name="C0">
+              <X>0.0000</X>
+              <Y>-0.3384</Y>
+              <Z>0.0000</Z>
+              <R00>1.0000</R00>
+              <R01>0.0000</R01>
+              <R02>0.0000</R02>
+              <R10>0.0000</R10>
+              <R11>1.0000</R11>
+              <R12>0.0000</R12>
+              <R20>0.0000</R20>
+              <R21>0.0000</R21>
+              <R22>1.0000</R22>
+            </CoordinateFrame>
+            <CoordinateFrame name="C1">
+              <X>0.0000</X>
+              <Y>0.0000</Y>
+              <Z>0.0000</Z>
+              <R00>1.0000</R00>
+              <R01>0.0000</R01>
+              <R02>0.0000</R02>
+              <R10>0.0000</R10>
+              <R11>1.0000</R11>
+              <R12>0.0000</R12>
+              <R20>0.0000</R20>
+              <R21>0.0000</R21>
+              <R22>1.0000</R22>
+            </CoordinateFrame>
+          </Properties>
+        </Item>
+      </Item>
+    </Item>
+  </Item>
+</roblox>
